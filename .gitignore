@@ -13,6 +13,9 @@ venv/
 chroma_db/
 chroma_langchain_db/
 
+# Downloaded source documents
+data/documents/*.pdf
+
 # Generated audio
 audio/generated/*
 !audio/generated/.gitkeep
