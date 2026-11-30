@@ -1,0 +1,16 @@
+langchain
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+chromadb
+pypdf
+python-dotenv
+requests
+gradio
+ragas
+google-genai
+assemblyai
+murf
