@@ -11,6 +11,5 @@ python-dotenv
 requests
 gradio
 ragas
-google-genai
 assemblyai
 murf
