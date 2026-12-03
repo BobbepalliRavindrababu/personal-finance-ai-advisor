@@ -324,3 +324,236 @@ The following components have been independently tested:
 - Add deployment, monitoring, and production-readiness improvements.
 
 **Engineering principle:** A financial AI assistant should not simply generate convincing answers. It should select the correct tools, retrieve relevant evidence, communicate uncertainty, and avoid presenting unsupported financial or tax information as fact.
+
+## 13. Comparing Retrieval Strategies: ChromaDB, Cross-Encoder, and RRF
+
+**Problem:**
+
+Basic vector search can retrieve relevant financial passages, but we needed to determine whether additional reranking could improve the relevance of retrieved evidence without introducing excessive latency.
+
+**Root Cause:**
+
+Vector similarity ranks documents based on embedding similarity. However, semantically similar passages are not always the most useful evidence for answering a specific question. We needed to measure whether reranking actually improved retrieval quality rather than assuming that a more complex pipeline would perform better.
+
+**Solution:**
+
+Implemented a three-way retrieval comparison using the same 15-question golden evaluation dataset.
+
+Compared the following configurations:
+
+- **A — Baseline:** ChromaDB vector similarity search, retrieving the top 3 chunks.
+- **B — Cross-Encoder:** ChromaDB retrieves the top 10 candidates, followed by Cross-Encoder reranking to select the top 3.
+- **C — Reciprocal Rank Fusion (RRF):** Combines the ChromaDB ranking and Cross-Encoder ranking using RRF, then selects the top 3 chunks.
+
+Technologies and configuration:
+- ChromaDB for vector similarity search.
+- `cross-encoder/ms-marco-MiniLM-L-6-v2` for reranking.
+- Reciprocal Rank Fusion with a constant of 60.
+- A shared set of 15 questions for a consistent comparison.
+
+The experiment measured retrieval latency and lexical evidence coverage.
+
+**Experimental Results:**
+
+| Metric | Baseline | Cross-Encoder | RRF |
+|---|---:|---:|---:|
+| Questions | 15 | 15 | 15 |
+| Mean latency | 0.1862 s | 1.4349 s | 1.4547 s |
+| Median latency | 0.1695 s | 1.2552 s | 1.1462 s |
+| Mean evidence coverage | 71.17% | 69.36% | 72.15% |
+
+**Key Findings:**
+
+- RRF achieved the highest average lexical evidence coverage at 72.15%.
+- This represented a 0.98 percentage-point improvement over the baseline.
+- Cross-Encoder reranking alone did not improve aggregate evidence coverage in this experiment.
+- RRF increased mean retrieval latency from 0.1862 seconds to 1.4547 seconds.
+- The additional reranking stages introduced a significant latency trade-off.
+
+**Outcome:**
+
+Established a measurable comparison between three retrieval strategies instead of assuming that reranking automatically improves retrieval quality. The experiment showed that a small improvement in evidence coverage can come with a substantial latency cost.
+
+**Measurement limitation:**
+
+Evidence coverage is a lexical diagnostic that measures overlap with expected evidence. It is not a direct measure of semantic retrieval accuracy, answer correctness, or hallucination rate. These results are from one experiment run and should be validated through repeated runs before making stronger performance claims.
+
+**Experiment file:** `tests/experiments/retrieval_comparison.py`
+
+**Results file:** `data/evaluation/results/retrieval_comparison.json`
+
+---
+
+## 14. Evaluating Answer Quality Using RAGAS
+
+**Problem:**
+
+Retrieval metrics alone cannot establish whether the final LLM-generated answer is faithful to the retrieved financial documents or relevant to the user's question.
+
+**Root Cause:**
+
+A retriever may return relevant passages, but the LLM can still misunderstand, omit, or introduce unsupported information while generating an answer.
+
+**Solution:**
+
+Integrated RAGAS evaluation using a 15-question golden dataset containing SEBI and GST questions.
+
+The evaluation included:
+
+- **Faithfulness:** Whether the generated answer is supported by the retrieved context.
+- **Answer Relevancy:** Whether the answer addresses the user's question.
+- **Context Precision:** Whether retrieved context contains relevant information.
+- **Context Recall:** Whether the retrieved context covers the expected reference information.
+
+**Earlier Evaluation Results:**
+
+The initial evaluation used the Cross-Encoder retrieval configuration.
+
+| Metric | Average Score |
+|---|---:|
+| Faithfulness | 1.0000 |
+| Answer Relevancy | 0.9045 |
+| Context Precision | 0.9300 |
+| Context Recall | 1.0000 |
+
+**Findings and Issues Identified:**
+
+- One GST question had lower answer relevancy despite an apparently accurate response.
+- Another GST question had low context precision because the exact relevant passage appeared at rank 4 in the Cross-Encoder ranking.
+- ChromaDB had ranked that exact passage first, demonstrating that reranking can sometimes move useful evidence lower in the results.
+
+**Outcome:**
+
+Established an initial answer-quality evaluation baseline and identified cases where retrieval ranking and answer evaluation needed further investigation.
+
+**Important distinction:** These are results from the earlier Cross-Encoder evaluation. They are not results from the newer three-way RRF comparison. They should not be interpreted as proof that RRF improved answer faithfulness or reduced hallucinations.
+
+---
+
+## 15. Handling Gemini API Quota Exhaustion During Evaluation
+
+**Problem:**
+
+During the RRF evaluation, RAGAS could not complete answer generation because the Gemini API returned a `429 RESOURCE_EXHAUSTED` error.
+
+**Root Cause:**
+
+The Gemini free-tier daily request quota for the configured model had been exhausted. The API response indicated a limit of 500 requests per day and a retry delay of approximately 16 hours.
+
+**Investigation and Solution:**
+
+- Inspected the API error response to identify the exhausted quota.
+- Confirmed that the failure was caused by API request limits rather than the retrieval pipeline.
+- Avoided treating the failed evaluation as a valid RAGAS result.
+- Kept the completed retrieval comparison results separate from the incomplete answer-generation evaluation.
+
+**Outcome:**
+
+The three-way retrieval experiment was completed independently, and its results were saved successfully. However, the RRF RAGAS evaluation remains incomplete until API quota becomes available again.
+
+**Future improvement:**
+
+Introduce quota-aware retry handling and resume evaluation from saved results rather than repeatedly retrying requests that cannot succeed within the available quota.
+
+---
+
+## 16. Fixing Python Module Execution and Experiment Entry Points
+
+**Problem:**
+
+The retrieval experiment initially failed when executed directly:
+
+```text
+ModuleNotFoundError: No module named 'app'
+```
+
+After switching to module execution, the script ran without displaying results.
+
+**Root Cause:**
+
+- Direct script execution did not correctly resolve project-root package imports.
+- The experiment file was missing the `if __name__ == "__main__":` entry-point call needed to execute `main()`.
+
+**Solution:**
+
+Ran the experiment from the project root using Python module execution:
+
+```powershell
+python -m tests.experiments.retrieval_comparison
+```
+
+Added the missing entry-point block:
+
+```python
+if __name__ == "__main__":
+    main()
+```
+
+**Outcome:**
+
+The experiment executed successfully, processed all 15 evaluation questions, and saved the comparison results to the JSON output file.
+
+---
+
+## 17. Future Scope
+
+The current implementation establishes the core document ingestion, retrieval, agent, market-data, and voice workflows. The following improvements are planned to make the Personal Finance AI Advisor more reliable, measurable, and production-ready.
+
+### Retrieval and RAG Improvements
+
+- Investigate retrieval failures involving exact GST provisions, product classifications, and financial terminology.
+- Experiment with chunk sizes, chunk overlap, and metadata-based filtering.
+- Compare vector search, keyword search, hybrid retrieval, Cross-Encoder reranking, and RRF.
+- Evaluate retrieval configurations across repeated runs and a larger golden dataset.
+- Complete RAGAS evaluation for the RRF configuration.
+- Explore query rewriting and multi-query retrieval for complex financial questions.
+
+### Hallucination and Answer Reliability
+
+- Create answerable, unanswerable, and adversarial financial evaluation questions.
+- Measure whether generated claims are supported by retrieved document passages.
+- Evaluate faithfulness and unsupported-answer behaviour across different retrieval configurations.
+- Improve the agent's handling of insufficient evidence by explicitly communicating uncertainty.
+- Strengthen source citations so users can trace important financial and tax information to the original documents.
+
+### Latency and Token Optimisation
+
+- Measure end-to-end response latency, separating retrieval, reranking, and LLM generation time.
+- Capture actual input and output token consumption from model usage metadata.
+- Investigate whether reducing candidate counts or optimising reranking can lower latency without significantly affecting retrieval quality.
+- Compare different context sizes and prompt configurations.
+- Introduce caching where appropriate to avoid repeated processing of identical queries.
+
+### Financial Data Accuracy and Coverage
+
+- Add more authoritative financial education documents from SEBI, RBI, and other official government sources.
+- Verify tax-related information against the latest applicable official notifications.
+- Improve handling of financial questions involving multiple tax categories or product classifications.
+- Add document versioning and update checks so outdated financial information can be identified.
+- Clearly distinguish educational information from personalised financial, investment, or tax advice.
+
+### Agent and API Reliability
+
+- Improve tool selection for ambiguous questions and questions requiring multiple tools.
+- Add quota-aware retries, timeout handling, and fallback strategies for external API failures.
+- Improve validation of external market-data responses.
+- Record tool execution details and errors to simplify debugging.
+- Evaluate agent behaviour using a broader collection of tool-selection test cases.
+
+### User Interface and Voice Experience
+
+- Complete the Gradio interface for combined text and voice interaction.
+- Display document sources, page numbers, and relevant supporting passages alongside answers.
+- Improve audio playback and generated-file handling.
+- Add clearer error messages for transcription, text-to-speech, and API failures.
+
+### Deployment, Monitoring, and Testing
+
+- Containerise the application using Docker.
+- Deploy the application to a suitable cloud environment.
+- Add structured logging and application monitoring.
+- Introduce automated tests for ingestion, retrieval, agent tools, and API integrations.
+- Add continuous integration checks to validate changes before deployment.
+- Monitor latency, API usage, failures, and resource consumption.
+
+**Engineering takeaway:** Retrieval quality, answer quality, latency, token consumption, and hallucination are different dimensions. Each needs its own measurement. An improvement in one metric should not automatically be presented as an improvement in the others.
