@@ -1,0 +1,1001 @@
+{
+  "dataset_questions": 15,
+  "baseline": {
+    "configuration": "baseline",
+    "question_count": 15,
+    "mean_latency_seconds": 0.1862,
+    "median_latency_seconds": 0.1695,
+    "mean_evidence_coverage": 0.7117
+  },
+  "cross_encoder": {
+    "configuration": "cross_encoder",
+    "question_count": 15,
+    "mean_latency_seconds": 1.4349,
+    "median_latency_seconds": 1.2552,
+    "mean_evidence_coverage": 0.6936
+  },
+  "current": {
+    "configuration": "current",
+    "question_count": 15,
+    "mean_latency_seconds": 1.4547,
+    "median_latency_seconds": 1.1462,
+    "mean_evidence_coverage": 0.7215
+  },
+  "results": [
+    {
+      "id": "SEBI001",
+      "question": "What is the difference between savings and investments?",
+      "baseline_total_seconds": 0.078783,
+      "baseline_evidence_coverage": 0.8571,
+      "baseline_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 4,
+          "content": "Investment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various \nproducts in which investments may be done are financial \nproducts viz. fixed deposit in bank, buying shares in stock \nmarket, investing in Mutual funds, etc. and non-financial \nproducts viz. purchase of land, gold, silver, etc. The \ninvestments may be done for short term, medium term or long-\nterm. While investing one should always remember that return on investments may rise \nor fall over time and it is quite normal for that to happen.  \n \nDifference between Savings and Investments is mentioned in the table below: \n \n Savings in Bank \nAccounts \nInvestment in Fixed Deposits \nand other financial products \nMeaning A portion of one’s income \nwhich is not used for \nexpenses. \nPutting your money in various \ninvestment products to make \nmoney grow. \nPurpose Savings are made to maintain"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 4,
+          "content": "Financial Education Booklet \n5 | P a g e  \n \nChapter 2 - Key Concepts in personal finance \n \nSome important concepts in personal finance which an individual should be aware of while \nmanaging their personal finances are mentioned as below: \n \nWhat are Savings? \nSavings are the surplus of income over expenditure.  \n \na. Income- Money earned from various sources like Salary, Wages, etc. \n \nb. Expenditure- Money spent on various items which include essential and non-\nessential items. \n \nPeople usually meet their short term goals with savings. Money in savings account of a \nbank earns a small amount of interest and it is easy to withdraw it whenever needed. \nPeople can save in savings bank accounts, Post Office savings accounts, etc. \n \nWhat are Investments? \nInvestment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 4,
+          "content": "Meaning A portion of one’s income \nwhich is not used for \nexpenses. \nPutting your money in various \ninvestment products to make \nmoney grow. \nPurpose Savings are made to maintain \nliquidity to meet short term or \nurgent requirements. \nInvestments are made to make the \nmoney grow by creating assets that \ncan generate income in the \nfuture/increase value of assets. \nRisk Low or negligible Depends upon the asset in which \ninvestment is done. \nLiquidity Highly liquid Comparatively less liquid"
+        }
+      ],
+      "cross_encoder_retrieval_seconds": 0.070483,
+      "cross_encoder_rerank_seconds": 0.728439,
+      "cross_encoder_total_seconds": 0.798922,
+      "cross_encoder_evidence_coverage": 0.8571,
+      "cross_encoder_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 4,
+          "content": "Investment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various \nproducts in which investments may be done are financial \nproducts viz. fixed deposit in bank, buying shares in stock \nmarket, investing in Mutual funds, etc. and non-financial \nproducts viz. purchase of land, gold, silver, etc. The \ninvestments may be done for short term, medium term or long-\nterm. While investing one should always remember that return on investments may rise \nor fall over time and it is quite normal for that to happen.  \n \nDifference between Savings and Investments is mentioned in the table below: \n \n Savings in Bank \nAccounts \nInvestment in Fixed Deposits \nand other financial products \nMeaning A portion of one’s income \nwhich is not used for \nexpenses. \nPutting your money in various \ninvestment products to make \nmoney grow. \nPurpose Savings are made to maintain"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 4,
+          "content": "Financial Education Booklet \n5 | P a g e  \n \nChapter 2 - Key Concepts in personal finance \n \nSome important concepts in personal finance which an individual should be aware of while \nmanaging their personal finances are mentioned as below: \n \nWhat are Savings? \nSavings are the surplus of income over expenditure.  \n \na. Income- Money earned from various sources like Salary, Wages, etc. \n \nb. Expenditure- Money spent on various items which include essential and non-\nessential items. \n \nPeople usually meet their short term goals with savings. Money in savings account of a \nbank earns a small amount of interest and it is easy to withdraw it whenever needed. \nPeople can save in savings bank accounts, Post Office savings accounts, etc. \n \nWhat are Investments? \nInvestment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 4,
+          "content": "Meaning A portion of one’s income \nwhich is not used for \nexpenses. \nPutting your money in various \ninvestment products to make \nmoney grow. \nPurpose Savings are made to maintain \nliquidity to meet short term or \nurgent requirements. \nInvestments are made to make the \nmoney grow by creating assets that \ncan generate income in the \nfuture/increase value of assets. \nRisk Low or negligible Depends upon the asset in which \ninvestment is done. \nLiquidity Highly liquid Comparatively less liquid"
+        }
+      ],
+      "current_retrieval_seconds": 0.095256,
+      "current_rerank_seconds": 0.700919,
+      "current_total_seconds": 0.796175,
+      "current_evidence_coverage": 0.8571,
+      "current_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 4,
+          "content": "Investment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various \nproducts in which investments may be done are financial \nproducts viz. fixed deposit in bank, buying shares in stock \nmarket, investing in Mutual funds, etc. and non-financial \nproducts viz. purchase of land, gold, silver, etc. The \ninvestments may be done for short term, medium term or long-\nterm. While investing one should always remember that return on investments may rise \nor fall over time and it is quite normal for that to happen.  \n \nDifference between Savings and Investments is mentioned in the table below: \n \n Savings in Bank \nAccounts \nInvestment in Fixed Deposits \nand other financial products \nMeaning A portion of one’s income \nwhich is not used for \nexpenses. \nPutting your money in various \ninvestment products to make \nmoney grow. \nPurpose Savings are made to maintain"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 4,
+          "content": "Financial Education Booklet \n5 | P a g e  \n \nChapter 2 - Key Concepts in personal finance \n \nSome important concepts in personal finance which an individual should be aware of while \nmanaging their personal finances are mentioned as below: \n \nWhat are Savings? \nSavings are the surplus of income over expenditure.  \n \na. Income- Money earned from various sources like Salary, Wages, etc. \n \nb. Expenditure- Money spent on various items which include essential and non-\nessential items. \n \nPeople usually meet their short term goals with savings. Money in savings account of a \nbank earns a small amount of interest and it is easy to withdraw it whenever needed. \nPeople can save in savings bank accounts, Post Office savings accounts, etc. \n \nWhat are Investments? \nInvestment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 4,
+          "content": "Meaning A portion of one’s income \nwhich is not used for \nexpenses. \nPutting your money in various \ninvestment products to make \nmoney grow. \nPurpose Savings are made to maintain \nliquidity to meet short term or \nurgent requirements. \nInvestments are made to make the \nmoney grow by creating assets that \ncan generate income in the \nfuture/increase value of assets. \nRisk Low or negligible Depends upon the asset in which \ninvestment is done. \nLiquidity Highly liquid Comparatively less liquid"
+        }
+      ]
+    },
+    {
+      "id": "SEBI002",
+      "question": "Why should individuals start saving and investing early?",
+      "baseline_total_seconds": 0.13678,
+      "baseline_evidence_coverage": 0.6154,
+      "baseline_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 4,
+          "content": "Financial Education Booklet \n5 | P a g e  \n \nChapter 2 - Key Concepts in personal finance \n \nSome important concepts in personal finance which an individual should be aware of while \nmanaging their personal finances are mentioned as below: \n \nWhat are Savings? \nSavings are the surplus of income over expenditure.  \n \na. Income- Money earned from various sources like Salary, Wages, etc. \n \nb. Expenditure- Money spent on various items which include essential and non-\nessential items. \n \nPeople usually meet their short term goals with savings. Money in savings account of a \nbank earns a small amount of interest and it is easy to withdraw it whenever needed. \nPeople can save in savings bank accounts, Post Office savings accounts, etc. \n \nWhat are Investments? \nInvestment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 10,
+          "content": "Financial Education Booklet \n11 | P a g e  \n \nYour net worth indicates your capacity to achieve your financial goals, such as buying a \nhome, paying for university education, future medical expenses, repayment of loan, etc. \n \nDevelop Financial Goals \nYour financial goals can range from acquiring assets, saving \nfor emergency as well as making investments for your future \nfinancial security. The financial goals of an individual can be \ncategorized as below: \na. Basic financial goals (food, clothing, shelter, etc.) \nb. Secondary or advanced financial goals (education, \nhouse, marriage, etc.) \nc. Retirement planning  \nd. Estate planning  \n \nIndividuals can use a variety of investment, risk management and tax planning strategies \nto meet their financial goals. These goals change over an individual's lifetime and \naccordingly the financial plan should be reviewed on a regular basis for any modification \nas per change in the circumstances."
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 11,
+          "content": "Financial Education Booklet \n12 | P a g e  \n \nAchievable Your goal should be \nwithin a reasonable \nreach. \nI will save money. I will save ₹ 48,000/- \nevery year by setting \naside ₹ 4,000/- every \nmonth. \nRealistic Your goals need to \nbe based on \nresources and \ntasks that you can \nreasonably \nachieve. \nBy saving regularly, I \nwill become a \nmillionaire. \nBy saving regularly, I \nwill be debt free by \nJanuary next year. If I \ncontinue saving \nregularly after clearing \nall my debt, by next \nDecember I will be \nsaving the sufficient  \namount to fund  six \nmonths of my living \nexpenses. \nTime-bound Goals with timelines \nallow you to track \nyour progress and \nencourage you to \nkeep going until you \nreach your goal. \nI will save money for \nmy daughter's \nmarriage. \nI will save ₹ 50,000/- \nevery year for next 10 \nyears for my daughter's \nmarriage. \n \nGoal-based investing focuses on meeting goals that are personal and specific. The focus"
+        }
+      ],
+      "cross_encoder_retrieval_seconds": 0.100833,
+      "cross_encoder_rerank_seconds": 1.653161,
+      "cross_encoder_total_seconds": 1.753994,
+      "cross_encoder_evidence_coverage": 0.6154,
+      "cross_encoder_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 5,
+          "content": "Financial Education Booklet \n6 | P a g e  \n \nWhat is the importance of saving and investing? \nInvesting money makes it grow for you. Any increase in the value of the investment over \na period of time, or investment income/returns that you receive, gets you that much closer \nto your financial goals. One should start saving and investing early in his or her life. The \nearlier you start, the better you will be placed in meeting your goals like owning a house, \nfinancing your child's education, funding for your retirement, etc. \n \nWhat are Assets and Liabilities? \nItems that you own and have economic value are your assets and \nitems which you owe to others or have borrowed from others are \nyour liabilities. For example, if you save and then invest in a fixed \ndeposit, it is your asset. On the other hand, if you borrow funds/ \ntake a loan from a bank or any individual, it is your liability.  \n \nWhat is Debt? \nMoney borrowed to meet shortfall of money when expenses are more than the funds"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 4,
+          "content": "Financial Education Booklet \n5 | P a g e  \n \nChapter 2 - Key Concepts in personal finance \n \nSome important concepts in personal finance which an individual should be aware of while \nmanaging their personal finances are mentioned as below: \n \nWhat are Savings? \nSavings are the surplus of income over expenditure.  \n \na. Income- Money earned from various sources like Salary, Wages, etc. \n \nb. Expenditure- Money spent on various items which include essential and non-\nessential items. \n \nPeople usually meet their short term goals with savings. Money in savings account of a \nbank earns a small amount of interest and it is easy to withdraw it whenever needed. \nPeople can save in savings bank accounts, Post Office savings accounts, etc. \n \nWhat are Investments? \nInvestment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 11,
+          "content": "marriage. \nI will save ₹ 50,000/- \nevery year for next 10 \nyears for my daughter's \nmarriage. \n \nGoal-based investing focuses on meeting goals that are personal and specific. The focus \nof this approach is to arrive at future value of different goals and then pursuing these goals \nthrough asset allocation made for investments according to each individual’s financial \ngoal. To adopt this strategy while investing, one must plan as per one's age, risk appetite \n(ability to take risk), financial situation and investment horizon. \n \nFive-Step Approach to Achieve Financial Goals \n \nSTEP 1: Identify specific financial goals \nIt is important to prepare a proper plan to fix each investment with a specific goal. It is very \nimportant to identify one’s financial goals and aspirations and estimate the amount of \nmoney it would be needed to fulfil them. \n \nSTEP 2: Classify goals into Short-term, Medium term or Long term"
+        }
+      ],
+      "current_retrieval_seconds": 0.102264,
+      "current_rerank_seconds": 1.746098,
+      "current_total_seconds": 1.848362,
+      "current_evidence_coverage": 0.6923,
+      "current_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 4,
+          "content": "Financial Education Booklet \n5 | P a g e  \n \nChapter 2 - Key Concepts in personal finance \n \nSome important concepts in personal finance which an individual should be aware of while \nmanaging their personal finances are mentioned as below: \n \nWhat are Savings? \nSavings are the surplus of income over expenditure.  \n \na. Income- Money earned from various sources like Salary, Wages, etc. \n \nb. Expenditure- Money spent on various items which include essential and non-\nessential items. \n \nPeople usually meet their short term goals with savings. Money in savings account of a \nbank earns a small amount of interest and it is easy to withdraw it whenever needed. \nPeople can save in savings bank accounts, Post Office savings accounts, etc. \n \nWhat are Investments? \nInvestment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 5,
+          "content": "Financial Education Booklet \n6 | P a g e  \n \nWhat is the importance of saving and investing? \nInvesting money makes it grow for you. Any increase in the value of the investment over \na period of time, or investment income/returns that you receive, gets you that much closer \nto your financial goals. One should start saving and investing early in his or her life. The \nearlier you start, the better you will be placed in meeting your goals like owning a house, \nfinancing your child's education, funding for your retirement, etc. \n \nWhat are Assets and Liabilities? \nItems that you own and have economic value are your assets and \nitems which you owe to others or have borrowed from others are \nyour liabilities. For example, if you save and then invest in a fixed \ndeposit, it is your asset. On the other hand, if you borrow funds/ \ntake a loan from a bank or any individual, it is your liability.  \n \nWhat is Debt? \nMoney borrowed to meet shortfall of money when expenses are more than the funds"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 10,
+          "content": "Financial Education Booklet \n11 | P a g e  \n \nYour net worth indicates your capacity to achieve your financial goals, such as buying a \nhome, paying for university education, future medical expenses, repayment of loan, etc. \n \nDevelop Financial Goals \nYour financial goals can range from acquiring assets, saving \nfor emergency as well as making investments for your future \nfinancial security. The financial goals of an individual can be \ncategorized as below: \na. Basic financial goals (food, clothing, shelter, etc.) \nb. Secondary or advanced financial goals (education, \nhouse, marriage, etc.) \nc. Retirement planning  \nd. Estate planning  \n \nIndividuals can use a variety of investment, risk management and tax planning strategies \nto meet their financial goals. These goals change over an individual's lifetime and \naccordingly the financial plan should be reviewed on a regular basis for any modification \nas per change in the circumstances."
+        }
+      ]
+    },
+    {
+      "id": "SEBI003",
+      "question": "What is inflation and how does it affect purchasing power?",
+      "baseline_total_seconds": 0.105636,
+      "baseline_evidence_coverage": 0.8333,
+      "baseline_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 5,
+          "content": "By receiving ₹500/- today, you can increase the future amount of your money by investing \nthe money and gaining interest or capital appreciation over a period of time.  \n \nAt the most basic level, the time value of money shows that time literally is money, i.e. the \nvalue of the money you have now is not the same as it will be in the future and vice versa. \n \nWhat is Inflation and its effect on Investments? \nInflation refers to rise in prices of goods and services. Over a period of time, as the cost \nof goods and services increases, the ability of a unit of money, say one rupee, to buy \ngoods and services keeps declining. In other words, the Purchasing Power of money, i.e. \nability of money to buy anything, decreases. It is important to take into account the effects \nof inflation on your investments during financial planning. Investors greatly fear inflation \nsince it reduces the value of their investment. \n \nHow does inflation affect my investment decision?"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 6,
+          "content": "Financial Education Booklet \n7 | P a g e  \n \nWhat are the steps that you can take to avoid the adverse effects of inflation? \nTry to determine your \"real rate of return”, or the return you can expect after factoring in \nthe effects of inflation. To reduce the risk of decrease in the value of money, you can \ninvest the money available to you today at a rate equal or higher than the rate of inflation. \n \nWhat is Power of Compounding? \nWith simple interest, you can earn interest only on the principal (that is, the amount you \ninitially invested); while with compounding interest, you earn interest on the principal as \nwell as, previously earned interest. \n \nLet us understand the magic of compounding with the help of an example. \nYear Principal Rate of return Return earned Maturity value \n1 1 ,000 9% 90 1,090 \n2 1 ,090 (1000+ interest earned of  90) 9% 98 1,188 \n3 1,188 (1,000+interest earned 90+98) 9% 295 1295 \n10  2,172 9% 195 2,367* \n20 5,142 9% 463 5,604 \n40 28,816 9% 2,593 31,409"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 5,
+          "content": "of inflation on your investments during financial planning. Investors greatly fear inflation \nsince it reduces the value of their investment. \n \nHow does inflation affect my investment decision? \nA Vada Pav costing ₹2/- five years ago would now cost ₹7/-. This increase in the price is \nnot as a result of higher quantity or a better quality of the Vada Pav, but due to inflation \nimpacting the prices of the ingredients and finally the end product."
+        }
+      ],
+      "cross_encoder_retrieval_seconds": 0.111995,
+      "cross_encoder_rerank_seconds": 2.052396,
+      "cross_encoder_total_seconds": 2.16439,
+      "cross_encoder_evidence_coverage": 0.8333,
+      "cross_encoder_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 5,
+          "content": "By receiving ₹500/- today, you can increase the future amount of your money by investing \nthe money and gaining interest or capital appreciation over a period of time.  \n \nAt the most basic level, the time value of money shows that time literally is money, i.e. the \nvalue of the money you have now is not the same as it will be in the future and vice versa. \n \nWhat is Inflation and its effect on Investments? \nInflation refers to rise in prices of goods and services. Over a period of time, as the cost \nof goods and services increases, the ability of a unit of money, say one rupee, to buy \ngoods and services keeps declining. In other words, the Purchasing Power of money, i.e. \nability of money to buy anything, decreases. It is important to take into account the effects \nof inflation on your investments during financial planning. Investors greatly fear inflation \nsince it reduces the value of their investment. \n \nHow does inflation affect my investment decision?"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 22,
+          "content": "the marketplace with the potential to take significant market share from the \ncompany an investor is invested in, a regulatory change, such as one that could \ndrive down company sales, a shift in management, a product recall, etc. \n \niii. Inflation risk \nInflation risk, also called as purchasing power risk, is the chance that the cash flows \nfrom an investment won't be worth as much in the future as they are today because \nof a decline in its purchasing power due to inflation. \n \niv. Liquidity risk \nLiquidity risk arises when an investment cannot be bought or sold or converted into \ncash quickly enough to prevent or minimize a loss or to meet any immediate \nTypes \nof \nRisks\nSystematic \nRisk\nUnsystematic \nRisk\nInflation Risk\nLiquidity Risk\nBusiness Risk\nVolatility Risk\nCurrency Risk"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 5,
+          "content": "of inflation on your investments during financial planning. Investors greatly fear inflation \nsince it reduces the value of their investment. \n \nHow does inflation affect my investment decision? \nA Vada Pav costing ₹2/- five years ago would now cost ₹7/-. This increase in the price is \nnot as a result of higher quantity or a better quality of the Vada Pav, but due to inflation \nimpacting the prices of the ingredients and finally the end product."
+        }
+      ],
+      "current_retrieval_seconds": 0.135628,
+      "current_rerank_seconds": 2.336946,
+      "current_total_seconds": 2.472574,
+      "current_evidence_coverage": 0.8333,
+      "current_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 5,
+          "content": "By receiving ₹500/- today, you can increase the future amount of your money by investing \nthe money and gaining interest or capital appreciation over a period of time.  \n \nAt the most basic level, the time value of money shows that time literally is money, i.e. the \nvalue of the money you have now is not the same as it will be in the future and vice versa. \n \nWhat is Inflation and its effect on Investments? \nInflation refers to rise in prices of goods and services. Over a period of time, as the cost \nof goods and services increases, the ability of a unit of money, say one rupee, to buy \ngoods and services keeps declining. In other words, the Purchasing Power of money, i.e. \nability of money to buy anything, decreases. It is important to take into account the effects \nof inflation on your investments during financial planning. Investors greatly fear inflation \nsince it reduces the value of their investment. \n \nHow does inflation affect my investment decision?"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 6,
+          "content": "Financial Education Booklet \n7 | P a g e  \n \nWhat are the steps that you can take to avoid the adverse effects of inflation? \nTry to determine your \"real rate of return”, or the return you can expect after factoring in \nthe effects of inflation. To reduce the risk of decrease in the value of money, you can \ninvest the money available to you today at a rate equal or higher than the rate of inflation. \n \nWhat is Power of Compounding? \nWith simple interest, you can earn interest only on the principal (that is, the amount you \ninitially invested); while with compounding interest, you earn interest on the principal as \nwell as, previously earned interest. \n \nLet us understand the magic of compounding with the help of an example. \nYear Principal Rate of return Return earned Maturity value \n1 1 ,000 9% 90 1,090 \n2 1 ,090 (1000+ interest earned of  90) 9% 98 1,188 \n3 1,188 (1,000+interest earned 90+98) 9% 295 1295 \n10  2,172 9% 195 2,367* \n20 5,142 9% 463 5,604 \n40 28,816 9% 2,593 31,409"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 22,
+          "content": "the marketplace with the potential to take significant market share from the \ncompany an investor is invested in, a regulatory change, such as one that could \ndrive down company sales, a shift in management, a product recall, etc. \n \niii. Inflation risk \nInflation risk, also called as purchasing power risk, is the chance that the cash flows \nfrom an investment won't be worth as much in the future as they are today because \nof a decline in its purchasing power due to inflation. \n \niv. Liquidity risk \nLiquidity risk arises when an investment cannot be bought or sold or converted into \ncash quickly enough to prevent or minimize a loss or to meet any immediate \nTypes \nof \nRisks\nSystematic \nRisk\nUnsystematic \nRisk\nInflation Risk\nLiquidity Risk\nBusiness Risk\nVolatility Risk\nCurrency Risk"
+        }
+      ]
+    },
+    {
+      "id": "SEBI004",
+      "question": "What is the difference between simple interest and compound interest?",
+      "baseline_total_seconds": 0.150044,
+      "baseline_evidence_coverage": 0.8125,
+      "baseline_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 6,
+          "content": "Financial Education Booklet \n7 | P a g e  \n \nWhat are the steps that you can take to avoid the adverse effects of inflation? \nTry to determine your \"real rate of return”, or the return you can expect after factoring in \nthe effects of inflation. To reduce the risk of decrease in the value of money, you can \ninvest the money available to you today at a rate equal or higher than the rate of inflation. \n \nWhat is Power of Compounding? \nWith simple interest, you can earn interest only on the principal (that is, the amount you \ninitially invested); while with compounding interest, you earn interest on the principal as \nwell as, previously earned interest. \n \nLet us understand the magic of compounding with the help of an example. \nYear Principal Rate of return Return earned Maturity value \n1 1 ,000 9% 90 1,090 \n2 1 ,090 (1000+ interest earned of  90) 9% 98 1,188 \n3 1,188 (1,000+interest earned 90+98) 9% 295 1295 \n10  2,172 9% 195 2,367* \n20 5,142 9% 463 5,604 \n40 28,816 9% 2,593 31,409"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 6,
+          "content": "2 1 ,090 (1000+ interest earned of  90) 9% 98 1,188 \n3 1,188 (1,000+interest earned 90+98) 9% 295 1295 \n10  2,172 9% 195 2,367* \n20 5,142 9% 463 5,604 \n40 28,816 9% 2,593 31,409 \n \n*Principal amount is changing at the end of every year on account of addition of return \nearned for that year to the principal. As principal is increasing every year, the return earned \non increased principal also is increasing. \n \nThe above example shows how an initial investment of ₹1,000/- grows to ₹31,409/- over \na period of 40 years. When the return is reinvested, you earn a return on the previously \nearned return and so on.  Whereas in case of simple interest, the principle amount remains \nat ₹1,000/- only for all the 40 years and with annual interest of ₹90/-, the amount grows to \nonly ₹4,600/-. \n \nNote: \n­ Principal + return from the first year collectively becomes the principal for the \nsecond year. \n­ Principal + return from the second year collectively becomes the Principal for the"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 14,
+          "content": "Financial Education Booklet \n15 | P a g e  \n \nFor example, if the present market value is higher than the value at the time of investment, \nit is called appreciation or gain. In case the market value is lower than the value at the \ntime of investment, it is called depreciation or loss. \n \nD. Returns from Investment \nReturns from Investment can be described as money made by an investor on his/ her \ninvestment. The returns can be in two ways as explained below: \n \nRegular Income \n \n• Equity Investment: You get dividend when you buy and hold equity shares of a \ncompany and units of equity mutual fund. \n \n• Fixed Income Investment: In debt securities, you receive fixed interest on interest \nbearing Investments \n \nCapital Appreciation \n• When the value of initial investment increases over a period of time and the investor \nbenefits by selling part or whole of the investment at the increased value, it is called \nCapital Appreciation."
+        }
+      ],
+      "cross_encoder_retrieval_seconds": 0.13137,
+      "cross_encoder_rerank_seconds": 0.992735,
+      "cross_encoder_total_seconds": 1.124105,
+      "cross_encoder_evidence_coverage": 0.875,
+      "cross_encoder_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 6,
+          "content": "Financial Education Booklet \n7 | P a g e  \n \nWhat are the steps that you can take to avoid the adverse effects of inflation? \nTry to determine your \"real rate of return”, or the return you can expect after factoring in \nthe effects of inflation. To reduce the risk of decrease in the value of money, you can \ninvest the money available to you today at a rate equal or higher than the rate of inflation. \n \nWhat is Power of Compounding? \nWith simple interest, you can earn interest only on the principal (that is, the amount you \ninitially invested); while with compounding interest, you earn interest on the principal as \nwell as, previously earned interest. \n \nLet us understand the magic of compounding with the help of an example. \nYear Principal Rate of return Return earned Maturity value \n1 1 ,000 9% 90 1,090 \n2 1 ,090 (1000+ interest earned of  90) 9% 98 1,188 \n3 1,188 (1,000+interest earned 90+98) 9% 295 1295 \n10  2,172 9% 195 2,367* \n20 5,142 9% 463 5,604 \n40 28,816 9% 2,593 31,409"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 6,
+          "content": "2 1 ,090 (1000+ interest earned of  90) 9% 98 1,188 \n3 1,188 (1,000+interest earned 90+98) 9% 295 1295 \n10  2,172 9% 195 2,367* \n20 5,142 9% 463 5,604 \n40 28,816 9% 2,593 31,409 \n \n*Principal amount is changing at the end of every year on account of addition of return \nearned for that year to the principal. As principal is increasing every year, the return earned \non increased principal also is increasing. \n \nThe above example shows how an initial investment of ₹1,000/- grows to ₹31,409/- over \na period of 40 years. When the return is reinvested, you earn a return on the previously \nearned return and so on.  Whereas in case of simple interest, the principle amount remains \nat ₹1,000/- only for all the 40 years and with annual interest of ₹90/-, the amount grows to \nonly ₹4,600/-. \n \nNote: \n­ Principal + return from the first year collectively becomes the principal for the \nsecond year. \n­ Principal + return from the second year collectively becomes the Principal for the"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 4,
+          "content": "Investment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various \nproducts in which investments may be done are financial \nproducts viz. fixed deposit in bank, buying shares in stock \nmarket, investing in Mutual funds, etc. and non-financial \nproducts viz. purchase of land, gold, silver, etc. The \ninvestments may be done for short term, medium term or long-\nterm. While investing one should always remember that return on investments may rise \nor fall over time and it is quite normal for that to happen.  \n \nDifference between Savings and Investments is mentioned in the table below: \n \n Savings in Bank \nAccounts \nInvestment in Fixed Deposits \nand other financial products \nMeaning A portion of one’s income \nwhich is not used for \nexpenses. \nPutting your money in various \ninvestment products to make \nmoney grow. \nPurpose Savings are made to maintain"
+        }
+      ],
+      "current_retrieval_seconds": 0.146673,
+      "current_rerank_seconds": 0.962703,
+      "current_total_seconds": 1.109376,
+      "current_evidence_coverage": 0.8125,
+      "current_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 6,
+          "content": "Financial Education Booklet \n7 | P a g e  \n \nWhat are the steps that you can take to avoid the adverse effects of inflation? \nTry to determine your \"real rate of return”, or the return you can expect after factoring in \nthe effects of inflation. To reduce the risk of decrease in the value of money, you can \ninvest the money available to you today at a rate equal or higher than the rate of inflation. \n \nWhat is Power of Compounding? \nWith simple interest, you can earn interest only on the principal (that is, the amount you \ninitially invested); while with compounding interest, you earn interest on the principal as \nwell as, previously earned interest. \n \nLet us understand the magic of compounding with the help of an example. \nYear Principal Rate of return Return earned Maturity value \n1 1 ,000 9% 90 1,090 \n2 1 ,090 (1000+ interest earned of  90) 9% 98 1,188 \n3 1,188 (1,000+interest earned 90+98) 9% 295 1295 \n10  2,172 9% 195 2,367* \n20 5,142 9% 463 5,604 \n40 28,816 9% 2,593 31,409"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 6,
+          "content": "2 1 ,090 (1000+ interest earned of  90) 9% 98 1,188 \n3 1,188 (1,000+interest earned 90+98) 9% 295 1295 \n10  2,172 9% 195 2,367* \n20 5,142 9% 463 5,604 \n40 28,816 9% 2,593 31,409 \n \n*Principal amount is changing at the end of every year on account of addition of return \nearned for that year to the principal. As principal is increasing every year, the return earned \non increased principal also is increasing. \n \nThe above example shows how an initial investment of ₹1,000/- grows to ₹31,409/- over \na period of 40 years. When the return is reinvested, you earn a return on the previously \nearned return and so on.  Whereas in case of simple interest, the principle amount remains \nat ₹1,000/- only for all the 40 years and with annual interest of ₹90/-, the amount grows to \nonly ₹4,600/-. \n \nNote: \n­ Principal + return from the first year collectively becomes the principal for the \nsecond year. \n­ Principal + return from the second year collectively becomes the Principal for the"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 14,
+          "content": "Financial Education Booklet \n15 | P a g e  \n \nFor example, if the present market value is higher than the value at the time of investment, \nit is called appreciation or gain. In case the market value is lower than the value at the \ntime of investment, it is called depreciation or loss. \n \nD. Returns from Investment \nReturns from Investment can be described as money made by an investor on his/ her \ninvestment. The returns can be in two ways as explained below: \n \nRegular Income \n \n• Equity Investment: You get dividend when you buy and hold equity shares of a \ncompany and units of equity mutual fund. \n \n• Fixed Income Investment: In debt securities, you receive fixed interest on interest \nbearing Investments \n \nCapital Appreciation \n• When the value of initial investment increases over a period of time and the investor \nbenefits by selling part or whole of the investment at the increased value, it is called \nCapital Appreciation."
+        }
+      ]
+    },
+    {
+      "id": "SEBI005",
+      "question": "What is rupee cost averaging?",
+      "baseline_total_seconds": 0.220646,
+      "baseline_evidence_coverage": 0.7391,
+      "baseline_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 7,
+          "content": "Financial Education Booklet \n8 | P a g e  \n \n \n \nThe Rule of 72 \nMathematicians say that you can find out how long it \nwill take you to double your money simply by dividing \nthe number 72 by the interest rate. So let's say your \nparents give you ₹200/- for your birthday and you plan \nto invest it. If you put the money into an account that \nearns 6 percent (6%) interest a year, how long will it \ntake to grow to ₹400/-/? \n \n72 / 6% interest = 12 years \nSo in 12 years, your money will have doubled to ₹400/-. \n \nRupee Cost Averaging \nRupee cost averaging is the process in which you invest a fixed amount of money at \nregular intervals irrespective of market fluctuations. For example, you buy more units when \nunit prices are low and less units when unit prices are high. By investing according to a \nschedule, you avoid the complex or even impossible duty of trying to figure out the exact \nbest time to invest. The rupee cost averaging effect averages out the costs of your units"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 7,
+          "content": "schedule, you avoid the complex or even impossible duty of trying to figure out the exact \nbest time to invest. The rupee cost averaging effect averages out the costs of your units \nand hence lessens the impact of short-term market fluctuations on your investments. For \nexample, look at the table below: \n \nMonth Amount Paid Cost per unit Number of units bought (Amount paid / Cost) \nJan 2000 50.00 40 \nFeb 2000 41.67 48 \nMar 2000 47.62 42 \nApr 2000 58.82 34 \nMay 2000 71.42 28 \nJun 2000 66.67 30 \nDivide the rule number (72) by the annual \ninterest rate (R) to find out the approximate time \n(T) required for doubling your money."
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 31,
+          "content": "Financial Education Booklet \n32 | P a g e  \n \nrupee-cost averaging factor. As the investments are done over different market cycles, \nthe investor benefits from the market volatility by getting to buy more units of the same \nfund when the markets are low and buying less units when the prices are high. \n \nAn investor can invest a pre-determined fixed amount as low as ₹500/- in a scheme every \nmonth or quarter, depending on his/her convenience through post-dated cheques, through \nStanding instruction (SI) facility or through ECS (Electronic Clearing Service) facility. \nInvestors need to fill up an application form and SIP mandate form on which they need to \nindicate their choice for the SIP date (basically when the pre-determined amount will be \ninvested). Subsequent SIPs may be auto-debited through a standing instruction, \nelectronic clearing service or post-dated cheques. \n \nAdvantages of SIP"
+        }
+      ],
+      "cross_encoder_retrieval_seconds": 0.167229,
+      "cross_encoder_rerank_seconds": 1.482365,
+      "cross_encoder_total_seconds": 1.649594,
+      "cross_encoder_evidence_coverage": 0.7391,
+      "cross_encoder_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 7,
+          "content": "Financial Education Booklet \n8 | P a g e  \n \n \n \nThe Rule of 72 \nMathematicians say that you can find out how long it \nwill take you to double your money simply by dividing \nthe number 72 by the interest rate. So let's say your \nparents give you ₹200/- for your birthday and you plan \nto invest it. If you put the money into an account that \nearns 6 percent (6%) interest a year, how long will it \ntake to grow to ₹400/-/? \n \n72 / 6% interest = 12 years \nSo in 12 years, your money will have doubled to ₹400/-. \n \nRupee Cost Averaging \nRupee cost averaging is the process in which you invest a fixed amount of money at \nregular intervals irrespective of market fluctuations. For example, you buy more units when \nunit prices are low and less units when unit prices are high. By investing according to a \nschedule, you avoid the complex or even impossible duty of trying to figure out the exact \nbest time to invest. The rupee cost averaging effect averages out the costs of your units"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 7,
+          "content": "schedule, you avoid the complex or even impossible duty of trying to figure out the exact \nbest time to invest. The rupee cost averaging effect averages out the costs of your units \nand hence lessens the impact of short-term market fluctuations on your investments. For \nexample, look at the table below: \n \nMonth Amount Paid Cost per unit Number of units bought (Amount paid / Cost) \nJan 2000 50.00 40 \nFeb 2000 41.67 48 \nMar 2000 47.62 42 \nApr 2000 58.82 34 \nMay 2000 71.42 28 \nJun 2000 66.67 30 \nDivide the rule number (72) by the annual \ninterest rate (R) to find out the approximate time \n(T) required for doubling your money."
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 31,
+          "content": "Financial Education Booklet \n32 | P a g e  \n \nrupee-cost averaging factor. As the investments are done over different market cycles, \nthe investor benefits from the market volatility by getting to buy more units of the same \nfund when the markets are low and buying less units when the prices are high. \n \nAn investor can invest a pre-determined fixed amount as low as ₹500/- in a scheme every \nmonth or quarter, depending on his/her convenience through post-dated cheques, through \nStanding instruction (SI) facility or through ECS (Electronic Clearing Service) facility. \nInvestors need to fill up an application form and SIP mandate form on which they need to \nindicate their choice for the SIP date (basically when the pre-determined amount will be \ninvested). Subsequent SIPs may be auto-debited through a standing instruction, \nelectronic clearing service or post-dated cheques. \n \nAdvantages of SIP"
+        }
+      ],
+      "current_retrieval_seconds": 0.171537,
+      "current_rerank_seconds": 1.438884,
+      "current_total_seconds": 1.610422,
+      "current_evidence_coverage": 0.7391,
+      "current_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 7,
+          "content": "Financial Education Booklet \n8 | P a g e  \n \n \n \nThe Rule of 72 \nMathematicians say that you can find out how long it \nwill take you to double your money simply by dividing \nthe number 72 by the interest rate. So let's say your \nparents give you ₹200/- for your birthday and you plan \nto invest it. If you put the money into an account that \nearns 6 percent (6%) interest a year, how long will it \ntake to grow to ₹400/-/? \n \n72 / 6% interest = 12 years \nSo in 12 years, your money will have doubled to ₹400/-. \n \nRupee Cost Averaging \nRupee cost averaging is the process in which you invest a fixed amount of money at \nregular intervals irrespective of market fluctuations. For example, you buy more units when \nunit prices are low and less units when unit prices are high. By investing according to a \nschedule, you avoid the complex or even impossible duty of trying to figure out the exact \nbest time to invest. The rupee cost averaging effect averages out the costs of your units"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 7,
+          "content": "schedule, you avoid the complex or even impossible duty of trying to figure out the exact \nbest time to invest. The rupee cost averaging effect averages out the costs of your units \nand hence lessens the impact of short-term market fluctuations on your investments. For \nexample, look at the table below: \n \nMonth Amount Paid Cost per unit Number of units bought (Amount paid / Cost) \nJan 2000 50.00 40 \nFeb 2000 41.67 48 \nMar 2000 47.62 42 \nApr 2000 58.82 34 \nMay 2000 71.42 28 \nJun 2000 66.67 30 \nDivide the rule number (72) by the annual \ninterest rate (R) to find out the approximate time \n(T) required for doubling your money."
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 31,
+          "content": "Financial Education Booklet \n32 | P a g e  \n \nrupee-cost averaging factor. As the investments are done over different market cycles, \nthe investor benefits from the market volatility by getting to buy more units of the same \nfund when the markets are low and buying less units when the prices are high. \n \nAn investor can invest a pre-determined fixed amount as low as ₹500/- in a scheme every \nmonth or quarter, depending on his/her convenience through post-dated cheques, through \nStanding instruction (SI) facility or through ECS (Electronic Clearing Service) facility. \nInvestors need to fill up an application form and SIP mandate form on which they need to \nindicate their choice for the SIP date (basically when the pre-determined amount will be \ninvested). Subsequent SIPs may be auto-debited through a standing instruction, \nelectronic clearing service or post-dated cheques. \n \nAdvantages of SIP"
+        }
+      ]
+    },
+    {
+      "id": "SEBI006",
+      "question": "What are the three pillars of investment?",
+      "baseline_total_seconds": 0.173189,
+      "baseline_evidence_coverage": 0.7333,
+      "baseline_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 13,
+          "content": "investments, mutual funds, etc. Every asset class has its own risk and return. Investments \nin equities are considered as high risk investments as their returns are subject to \nperformance of individual companies and general economic scenario. On the other hand, \ninvestments in the debt instruments are considered having relatively low risk.  \n \nFor instance, Government bonds are considered to be effectively \"risk free\" due to the \ntrust that government will not default on the repayment to investors. \n \nThree pillars of investment - The investment decision by an individual is influenced by \nsafety, liquidity and return. They are called the three pillars of investment. \n \ni. Safety: This is about how well protected the \nprincipal and return on the investment is. For \ninstance, if you lend ₹100/- to someone, will it \nbe repaid on time? Or, is your capital of ₹100/- \nsafe? Safety means your money invested is \nprotected and there is every possibility that on"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 13,
+          "content": "instance, if you lend ₹100/- to someone, will it \nbe repaid on time? Or, is your capital of ₹100/- \nsafe? Safety means your money invested is \nprotected and there is every possibility that on \nthe agreed date, or maybe even before, it \nwould be returned whenever needed. \n \nii. Liquidity: This pillar of investment is the degree of ease with which you can en-\ncash or liquidate your investment at fair value. In the above example, it will be \nabout how soon will you get your money back if you need it immediately? \n \niii. Return: What is the return you will get on your investments? It could be in the form \nof income, appreciation of capital invested or both. Income means an investment's \nearnings in the form of interest or dividend payment. Capital appreciation means \nthe increase in market value of investment over a period of time.  \nSafety\nReturnLiquidilty"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 4,
+          "content": "Financial Education Booklet \n5 | P a g e  \n \nChapter 2 - Key Concepts in personal finance \n \nSome important concepts in personal finance which an individual should be aware of while \nmanaging their personal finances are mentioned as below: \n \nWhat are Savings? \nSavings are the surplus of income over expenditure.  \n \na. Income- Money earned from various sources like Salary, Wages, etc. \n \nb. Expenditure- Money spent on various items which include essential and non-\nessential items. \n \nPeople usually meet their short term goals with savings. Money in savings account of a \nbank earns a small amount of interest and it is easy to withdraw it whenever needed. \nPeople can save in savings bank accounts, Post Office savings accounts, etc. \n \nWhat are Investments? \nInvestment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various"
+        }
+      ],
+      "cross_encoder_retrieval_seconds": 0.143092,
+      "cross_encoder_rerank_seconds": 0.824956,
+      "cross_encoder_total_seconds": 0.968048,
+      "cross_encoder_evidence_coverage": 0.6667,
+      "cross_encoder_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 13,
+          "content": "investments, mutual funds, etc. Every asset class has its own risk and return. Investments \nin equities are considered as high risk investments as their returns are subject to \nperformance of individual companies and general economic scenario. On the other hand, \ninvestments in the debt instruments are considered having relatively low risk.  \n \nFor instance, Government bonds are considered to be effectively \"risk free\" due to the \ntrust that government will not default on the repayment to investors. \n \nThree pillars of investment - The investment decision by an individual is influenced by \nsafety, liquidity and return. They are called the three pillars of investment. \n \ni. Safety: This is about how well protected the \nprincipal and return on the investment is. For \ninstance, if you lend ₹100/- to someone, will it \nbe repaid on time? Or, is your capital of ₹100/- \nsafe? Safety means your money invested is \nprotected and there is every possibility that on"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 13,
+          "content": "instance, if you lend ₹100/- to someone, will it \nbe repaid on time? Or, is your capital of ₹100/- \nsafe? Safety means your money invested is \nprotected and there is every possibility that on \nthe agreed date, or maybe even before, it \nwould be returned whenever needed. \n \nii. Liquidity: This pillar of investment is the degree of ease with which you can en-\ncash or liquidate your investment at fair value. In the above example, it will be \nabout how soon will you get your money back if you need it immediately? \n \niii. Return: What is the return you will get on your investments? It could be in the form \nof income, appreciation of capital invested or both. Income means an investment's \nearnings in the form of interest or dividend payment. Capital appreciation means \nthe increase in market value of investment over a period of time.  \nSafety\nReturnLiquidilty"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 4,
+          "content": "Investment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various \nproducts in which investments may be done are financial \nproducts viz. fixed deposit in bank, buying shares in stock \nmarket, investing in Mutual funds, etc. and non-financial \nproducts viz. purchase of land, gold, silver, etc. The \ninvestments may be done for short term, medium term or long-\nterm. While investing one should always remember that return on investments may rise \nor fall over time and it is quite normal for that to happen.  \n \nDifference between Savings and Investments is mentioned in the table below: \n \n Savings in Bank \nAccounts \nInvestment in Fixed Deposits \nand other financial products \nMeaning A portion of one’s income \nwhich is not used for \nexpenses. \nPutting your money in various \ninvestment products to make \nmoney grow. \nPurpose Savings are made to maintain"
+        }
+      ],
+      "current_retrieval_seconds": 0.212836,
+      "current_rerank_seconds": 0.933365,
+      "current_total_seconds": 1.1462,
+      "current_evidence_coverage": 0.7333,
+      "current_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 13,
+          "content": "investments, mutual funds, etc. Every asset class has its own risk and return. Investments \nin equities are considered as high risk investments as their returns are subject to \nperformance of individual companies and general economic scenario. On the other hand, \ninvestments in the debt instruments are considered having relatively low risk.  \n \nFor instance, Government bonds are considered to be effectively \"risk free\" due to the \ntrust that government will not default on the repayment to investors. \n \nThree pillars of investment - The investment decision by an individual is influenced by \nsafety, liquidity and return. They are called the three pillars of investment. \n \ni. Safety: This is about how well protected the \nprincipal and return on the investment is. For \ninstance, if you lend ₹100/- to someone, will it \nbe repaid on time? Or, is your capital of ₹100/- \nsafe? Safety means your money invested is \nprotected and there is every possibility that on"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 13,
+          "content": "instance, if you lend ₹100/- to someone, will it \nbe repaid on time? Or, is your capital of ₹100/- \nsafe? Safety means your money invested is \nprotected and there is every possibility that on \nthe agreed date, or maybe even before, it \nwould be returned whenever needed. \n \nii. Liquidity: This pillar of investment is the degree of ease with which you can en-\ncash or liquidate your investment at fair value. In the above example, it will be \nabout how soon will you get your money back if you need it immediately? \n \niii. Return: What is the return you will get on your investments? It could be in the form \nof income, appreciation of capital invested or both. Income means an investment's \nearnings in the form of interest or dividend payment. Capital appreciation means \nthe increase in market value of investment over a period of time.  \nSafety\nReturnLiquidilty"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 4,
+          "content": "Financial Education Booklet \n5 | P a g e  \n \nChapter 2 - Key Concepts in personal finance \n \nSome important concepts in personal finance which an individual should be aware of while \nmanaging their personal finances are mentioned as below: \n \nWhat are Savings? \nSavings are the surplus of income over expenditure.  \n \na. Income- Money earned from various sources like Salary, Wages, etc. \n \nb. Expenditure- Money spent on various items which include essential and non-\nessential items. \n \nPeople usually meet their short term goals with savings. Money in savings account of a \nbank earns a small amount of interest and it is easy to withdraw it whenever needed. \nPeople can save in savings bank accounts, Post Office savings accounts, etc. \n \nWhat are Investments? \nInvestment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various"
+        }
+      ]
+    },
+    {
+      "id": "SEBI007",
+      "question": "Why is diversification important when investing?",
+      "baseline_total_seconds": 0.169534,
+      "baseline_evidence_coverage": 0.8519,
+      "baseline_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 12,
+          "content": "classes such as equity, bonds, real estate, etc., to benefit from diversification, which helps \nreduce risk and increases the possibility of earning moderate to high returns on your \ninvestments. \n \nFor example: An individual’s portfolio when he/she invests in \nvarious asset classes (depending upon his financial goals, risk \nappetite, investment horizon, etc.) may look like any of the \nfollowing:  \n   \nSTEP 4: Choose the right investments with diversification (within asset classes) \nArriving at the right risk-return combination and choosing the right asset allocation can \nseem difficult. For a longer term goal, it is advisable to focus on maximizing returns with \ndiversified asset allocation. \n \nDiversification \nIt refers to the process which reduces risk by making investments into various financial \ninstruments, industries and other categories. It aims to minimize loss on return by investing"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 13,
+          "content": "Financial Education Booklet \n14 | P a g e  \n \nTIP: \n \n Don't put all eggs (invest all your money) in one \nbasket (asset class). \n Diversification is doing investment in various \nfinancial instruments or asset classes. \n Goal is to find an appropriate balance between \nrisk and return. \n \nSTEP 5: Review and revise financial plans \nTo stay on track, regularly review the progress towards your goals and investments. \nReview your investments like stocks and mutual funds in your portfolio. Certain products \nmay seem tailor-made for specific needs, but they may not be actually useful for one's \nportfolio. Be aware of such investment options. \n \nC. Choosing Investment Options & Understanding Risk \nThe investment products available for an investor are fixed income securities, equity \ninvestments, mutual funds, etc. Every asset class has its own risk and return. Investments \nin equities are considered as high risk investments as their returns are subject to"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 12,
+          "content": "It refers to the process which reduces risk by making investments into various financial \ninstruments, industries and other categories. It aims to minimize loss on return by investing \nin different asset classes (debt, equity, gold, real assets, etc.) that would react differently \nto the same event, such as those relating to the economy or markets. \n \nAlthough diversification does not provide guarantee against loss, it is the most important \ncomponent for reaching long-term financial goals while minimizing risk. \nTotal Portfolio\nGold: \n15% \nEquity: \n60% \nDebt: \n25% \nTotal Portfolio\nGold: \n15% \nEquity: \n70% \nDebt: \n15% \nTotal Portfolio\nGold: \n10% \nEquity: \n40% \nDebt: \n50%"
+        }
+      ],
+      "cross_encoder_retrieval_seconds": 0.151532,
+      "cross_encoder_rerank_seconds": 1.07021,
+      "cross_encoder_total_seconds": 1.221742,
+      "cross_encoder_evidence_coverage": 0.8519,
+      "cross_encoder_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 12,
+          "content": "It refers to the process which reduces risk by making investments into various financial \ninstruments, industries and other categories. It aims to minimize loss on return by investing \nin different asset classes (debt, equity, gold, real assets, etc.) that would react differently \nto the same event, such as those relating to the economy or markets. \n \nAlthough diversification does not provide guarantee against loss, it is the most important \ncomponent for reaching long-term financial goals while minimizing risk. \nTotal Portfolio\nGold: \n15% \nEquity: \n60% \nDebt: \n25% \nTotal Portfolio\nGold: \n15% \nEquity: \n70% \nDebt: \n15% \nTotal Portfolio\nGold: \n10% \nEquity: \n40% \nDebt: \n50%"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 12,
+          "content": "classes such as equity, bonds, real estate, etc., to benefit from diversification, which helps \nreduce risk and increases the possibility of earning moderate to high returns on your \ninvestments. \n \nFor example: An individual’s portfolio when he/she invests in \nvarious asset classes (depending upon his financial goals, risk \nappetite, investment horizon, etc.) may look like any of the \nfollowing:  \n   \nSTEP 4: Choose the right investments with diversification (within asset classes) \nArriving at the right risk-return combination and choosing the right asset allocation can \nseem difficult. For a longer term goal, it is advisable to focus on maximizing returns with \ndiversified asset allocation. \n \nDiversification \nIt refers to the process which reduces risk by making investments into various financial \ninstruments, industries and other categories. It aims to minimize loss on return by investing"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 13,
+          "content": "Financial Education Booklet \n14 | P a g e  \n \nTIP: \n \n Don't put all eggs (invest all your money) in one \nbasket (asset class). \n Diversification is doing investment in various \nfinancial instruments or asset classes. \n Goal is to find an appropriate balance between \nrisk and return. \n \nSTEP 5: Review and revise financial plans \nTo stay on track, regularly review the progress towards your goals and investments. \nReview your investments like stocks and mutual funds in your portfolio. Certain products \nmay seem tailor-made for specific needs, but they may not be actually useful for one's \nportfolio. Be aware of such investment options. \n \nC. Choosing Investment Options & Understanding Risk \nThe investment products available for an investor are fixed income securities, equity \ninvestments, mutual funds, etc. Every asset class has its own risk and return. Investments \nin equities are considered as high risk investments as their returns are subject to"
+        }
+      ],
+      "current_retrieval_seconds": 0.156735,
+      "current_rerank_seconds": 0.821194,
+      "current_total_seconds": 0.977929,
+      "current_evidence_coverage": 0.8519,
+      "current_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 12,
+          "content": "classes such as equity, bonds, real estate, etc., to benefit from diversification, which helps \nreduce risk and increases the possibility of earning moderate to high returns on your \ninvestments. \n \nFor example: An individual’s portfolio when he/she invests in \nvarious asset classes (depending upon his financial goals, risk \nappetite, investment horizon, etc.) may look like any of the \nfollowing:  \n   \nSTEP 4: Choose the right investments with diversification (within asset classes) \nArriving at the right risk-return combination and choosing the right asset allocation can \nseem difficult. For a longer term goal, it is advisable to focus on maximizing returns with \ndiversified asset allocation. \n \nDiversification \nIt refers to the process which reduces risk by making investments into various financial \ninstruments, industries and other categories. It aims to minimize loss on return by investing"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 12,
+          "content": "It refers to the process which reduces risk by making investments into various financial \ninstruments, industries and other categories. It aims to minimize loss on return by investing \nin different asset classes (debt, equity, gold, real assets, etc.) that would react differently \nto the same event, such as those relating to the economy or markets. \n \nAlthough diversification does not provide guarantee against loss, it is the most important \ncomponent for reaching long-term financial goals while minimizing risk. \nTotal Portfolio\nGold: \n15% \nEquity: \n60% \nDebt: \n25% \nTotal Portfolio\nGold: \n15% \nEquity: \n70% \nDebt: \n15% \nTotal Portfolio\nGold: \n10% \nEquity: \n40% \nDebt: \n50%"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 13,
+          "content": "Financial Education Booklet \n14 | P a g e  \n \nTIP: \n \n Don't put all eggs (invest all your money) in one \nbasket (asset class). \n Diversification is doing investment in various \nfinancial instruments or asset classes. \n Goal is to find an appropriate balance between \nrisk and return. \n \nSTEP 5: Review and revise financial plans \nTo stay on track, regularly review the progress towards your goals and investments. \nReview your investments like stocks and mutual funds in your portfolio. Certain products \nmay seem tailor-made for specific needs, but they may not be actually useful for one's \nportfolio. Be aware of such investment options. \n \nC. Choosing Investment Options & Understanding Risk \nThe investment products available for an investor are fixed income securities, equity \ninvestments, mutual funds, etc. Every asset class has its own risk and return. Investments \nin equities are considered as high risk investments as their returns are subject to"
+        }
+      ]
+    },
+    {
+      "id": "SEBI008",
+      "question": "What precautions should investors take when dealing with investment advisers?",
+      "baseline_total_seconds": 0.17442,
+      "baseline_evidence_coverage": 0.5714,
+      "baseline_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 58,
+          "content": " Don't fall for stock tips offered under the \npretext of investment advice. \n Do not give your money for investment \nto the Investment Adviser. \n Don't fall for the promise of assured \nreturns. \n Don't let greed overcome rational \ninvestment decisions. \n Don't get carried away by luring \nadvertisements or market rumours. \n Avoid doing transactions only on the \nbasis of phone calls or messages from \nany Investment Adviser or its \nrepresentatives. \n Don't take decisions just because of \nrepeated messages and calls by \nInvestment Advisers. \n Do not fall prey to limited period \ndiscount or other incentives, gifts, etc. \noffered by Investment Advisers. \n Don't rush into making investments that \ndo not match your risk taking appetite \nand investment goals."
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 58,
+          "content": "Financial Education Booklet \n59 | P a g e  \n \nDos and Don'ts While Dealing with Investment Advisers \n \nDo’s Don't’s \n Always deal with SEBI registered \nInvestment Advisers (IAs). \n Check for SEBI registration number. The \nlist of all SEBI registered Investment \nAdvisers (IAs) is available on SEBI \nwebsite (https://www.sebi.gov.in) \n Ensure that the Investment Adviser has \na valid registration certificate. \n Pay only advisory fees to your \nInvestment Adviser. \n Make payments of advisory fees through \nbanking channels only and maintain duly \nsigned receipts mentioning the details of \nyour payments. \n Always ask for your risk profiling before \naccepting investment advice. \n Insist that Investment Adviser provides \nadvisory strictly on the basis of your risk \nprofiling and take into account available \ninvestment alternatives. \n Ask all relevant questions and clear your \ndoubts with your Investment Adviser \nbefore acting on advice. \n Assess the risk—return profile of the"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 56,
+          "content": "Financial Education Booklet \n57 | P a g e  \n \n \nCaution against Unregistered Investment Advisers \nSEBI registers Investment Advisers under SEBI (Investment Advisers) Regulations, 2013 \n[Last amended on July 03, 2020]. \"Investment Adviser\" means any person, who for \nconsideration, is engaged in the business of providing investment advice to clients or other \npersons or group of persons and includes any person who holds out himself as an \ninvestment adviser, by whatever name called. \n \nThe aim of the Regulation is to regulate \"investment advice\" which refers to advice relating \nto investing in, purchasing, selling or otherwise dealing in securities or investment \nproducts, and advice on investment portfolio containing securities or investment products, \nwhether written, verbal or through any other means of communication for the benefit of \nthe client and shall include financial planning: Provided that investment advice given"
+        }
+      ],
+      "cross_encoder_retrieval_seconds": 0.136511,
+      "cross_encoder_rerank_seconds": 0.815616,
+      "cross_encoder_total_seconds": 0.952126,
+      "cross_encoder_evidence_coverage": 0.381,
+      "cross_encoder_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 58,
+          "content": "investment alternatives. \n Ask all relevant questions and clear your \ndoubts with your Investment Adviser \nbefore acting on advice. \n Assess the risk—return profile of the \ninvestment as well as the liquidity and \nsafety aspects before making \ninvestments. \n Insist on getting the terms and \nconditions in writing duly signed and \nstamped. Read these terms and \nconditions carefully particularly \nregarding advisory fees, advisory plans \ncategory of recommendations, etc. \nbefore dealing with any Investment \nAdviser. \n Be vigilant in your transactions. \n Approach the appropriate authorities for \nredressal of your doubts / grievances. \nInform SEBI about Investment Advisers \noffering assured or guaranteed returns. \n Do not deal with unregistered entities. \n Don't fall for stock tips offered under the \npretext of investment advice. \n Do not give your money for investment \nto the Investment Adviser. \n Don't fall for the promise of assured \nreturns."
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 57,
+          "content": " Assured returns being offered by the investment advisers to the clients. \n Charging exorbitant fees from client with a false promise of handsome returns. \n Mis-selling by IA without adhering to the risk profile of the client, to earn higher fees. \nOn receiving complaints for refund of fees from client for loss incurred, IA offer higher \nrisk products to clients with a promise that they will recover their losses. \n Trading on behalf of the clients. \n Automatically upgrading or changing the service to higher risk products, not matching \nwith the client profile and without the consent of the client. \n Poor service by the IA causing loss of money to the clients.  \n Refund related issues. \n \nInvestors therefore need to be aware and guard themselves against above mentioned \npractices present in the market and deal with caution with entities claiming expertise in \ncapital markets. Investors are advised to take advice for investment only from entities"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 58,
+          "content": " Don't fall for stock tips offered under the \npretext of investment advice. \n Do not give your money for investment \nto the Investment Adviser. \n Don't fall for the promise of assured \nreturns. \n Don't let greed overcome rational \ninvestment decisions. \n Don't get carried away by luring \nadvertisements or market rumours. \n Avoid doing transactions only on the \nbasis of phone calls or messages from \nany Investment Adviser or its \nrepresentatives. \n Don't take decisions just because of \nrepeated messages and calls by \nInvestment Advisers. \n Do not fall prey to limited period \ndiscount or other incentives, gifts, etc. \noffered by Investment Advisers. \n Don't rush into making investments that \ndo not match your risk taking appetite \nand investment goals."
+        }
+      ],
+      "current_retrieval_seconds": 0.164612,
+      "current_rerank_seconds": 0.81933,
+      "current_total_seconds": 0.983942,
+      "current_evidence_coverage": 0.5238,
+      "current_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 58,
+          "content": " Don't fall for stock tips offered under the \npretext of investment advice. \n Do not give your money for investment \nto the Investment Adviser. \n Don't fall for the promise of assured \nreturns. \n Don't let greed overcome rational \ninvestment decisions. \n Don't get carried away by luring \nadvertisements or market rumours. \n Avoid doing transactions only on the \nbasis of phone calls or messages from \nany Investment Adviser or its \nrepresentatives. \n Don't take decisions just because of \nrepeated messages and calls by \nInvestment Advisers. \n Do not fall prey to limited period \ndiscount or other incentives, gifts, etc. \noffered by Investment Advisers. \n Don't rush into making investments that \ndo not match your risk taking appetite \nand investment goals."
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 58,
+          "content": "Financial Education Booklet \n59 | P a g e  \n \nDos and Don'ts While Dealing with Investment Advisers \n \nDo’s Don't’s \n Always deal with SEBI registered \nInvestment Advisers (IAs). \n Check for SEBI registration number. The \nlist of all SEBI registered Investment \nAdvisers (IAs) is available on SEBI \nwebsite (https://www.sebi.gov.in) \n Ensure that the Investment Adviser has \na valid registration certificate. \n Pay only advisory fees to your \nInvestment Adviser. \n Make payments of advisory fees through \nbanking channels only and maintain duly \nsigned receipts mentioning the details of \nyour payments. \n Always ask for your risk profiling before \naccepting investment advice. \n Insist that Investment Adviser provides \nadvisory strictly on the basis of your risk \nprofiling and take into account available \ninvestment alternatives. \n Ask all relevant questions and clear your \ndoubts with your Investment Adviser \nbefore acting on advice. \n Assess the risk—return profile of the"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 57,
+          "content": " Assured returns being offered by the investment advisers to the clients. \n Charging exorbitant fees from client with a false promise of handsome returns. \n Mis-selling by IA without adhering to the risk profile of the client, to earn higher fees. \nOn receiving complaints for refund of fees from client for loss incurred, IA offer higher \nrisk products to clients with a promise that they will recover their losses. \n Trading on behalf of the clients. \n Automatically upgrading or changing the service to higher risk products, not matching \nwith the client profile and without the consent of the client. \n Poor service by the IA causing loss of money to the clients.  \n Refund related issues. \n \nInvestors therefore need to be aware and guard themselves against above mentioned \npractices present in the market and deal with caution with entities claiming expertise in \ncapital markets. Investors are advised to take advice for investment only from entities"
+        }
+      ]
+    },
+    {
+      "id": "SEBI009",
+      "question": "Why should financial plans be reviewed regularly?",
+      "baseline_total_seconds": 0.137737,
+      "baseline_evidence_coverage": 0.375,
+      "baseline_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 10,
+          "content": "accordingly the financial plan should be reviewed on a regular basis for any modification \nas per change in the circumstances. \n \nTIP: While making financial plans, one should first ensure a planned savings amount \nand then plan for meeting expenses. \n \nMr. Warren Buffett, one of world’s successful investor, has said: - “Don’t save what is \nleft after spending; spend what is left after saving.” \n \nTherefore, the basic concept that everyone should focus upon while utilising his income \nis as follows: \nIncome – Savings = Expenditure \n \nWealth is not built overnight. One needs to set specific financial goals. A good financial \ngoal should be SMART i.e. Specific, Measurable, Achievable, Realistic and Time-\nbound. \n \n Description Incorrect Approach Right Approach \nSpecific You need to know \nexactly what you \nwant to achieve \nand when you want \nit. \nI need to set aside \nmoney for my grand \ndaughter's birthday \nnext year. \nI need to set aside ₹ \n10,000/- for my grand"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 3,
+          "content": "Financial Education Booklet \n4 | P a g e  \n \nChapter 1 – Introduction \n \nFinancial literacy assumes much significance in today's world. Financial literacy, as a life \nskill, is to be imparted to every individual for management of their personal finances. \nPeople face various issues like complexity of financial products, prevalence of fraudulent \nand Ponzi schemes, need for funds to get a better quality of life after retirement, etc. These \nissues have generated need for a better management of personal finances with proper \nmanagement of income and expenditure. \n \nFinancial education helps people in being financially literate and develop a positive \nattitude towards managing their income, expenditure, assets and liabilities properly, which \nwould lead them to a situation of better financial well-being. \n \nFinancial planning is must for every household. Financial planning goes beyond savings. \nIt is an investment with a purpose. It is a plan to save and spend future income and should"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 9,
+          "content": "Financial Education Booklet \n10 | P a g e  \n \nChapter 3 - Financial Planning \n \nA. Financial Planning \nFinancial planning is the process of estimating financial needs of a person and \nimplementing a comprehensive plan to meet those financial needs during his or her \nlifetime through investment. For instance, birth of a child, education, purchasing house, \nmarriage, meeting emergency situations like an illness, to meet the impact of an accident, \ndeath, or natural calamities like flood, etc.  \n \nB. Financial Planning Process \n \n \n \nDetermine Your Current Financial Situation \nIf you want to plan for the future, you need to understand your current financial position. \nYou need to understand what your incomes, expenses, assets and liabilities/debts are? \nYour net worth is simply assets you own minus liabilities you owe.  \n \nThe net worth is calculated as under: - \nAssets Liabilities \nParticulars Amount in Rupees Particulars Amount in Rupees \nCar 25,000 House Loan 20,00,000 \nBank"
+        }
+      ],
+      "cross_encoder_retrieval_seconds": 0.145086,
+      "cross_encoder_rerank_seconds": 2.156106,
+      "cross_encoder_total_seconds": 2.301191,
+      "cross_encoder_evidence_coverage": 0.4375,
+      "cross_encoder_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 10,
+          "content": "accordingly the financial plan should be reviewed on a regular basis for any modification \nas per change in the circumstances. \n \nTIP: While making financial plans, one should first ensure a planned savings amount \nand then plan for meeting expenses. \n \nMr. Warren Buffett, one of world’s successful investor, has said: - “Don’t save what is \nleft after spending; spend what is left after saving.” \n \nTherefore, the basic concept that everyone should focus upon while utilising his income \nis as follows: \nIncome – Savings = Expenditure \n \nWealth is not built overnight. One needs to set specific financial goals. A good financial \ngoal should be SMART i.e. Specific, Measurable, Achievable, Realistic and Time-\nbound. \n \n Description Incorrect Approach Right Approach \nSpecific You need to know \nexactly what you \nwant to achieve \nand when you want \nit. \nI need to set aside \nmoney for my grand \ndaughter's birthday \nnext year. \nI need to set aside ₹ \n10,000/- for my grand"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 10,
+          "content": "Financial Education Booklet \n11 | P a g e  \n \nYour net worth indicates your capacity to achieve your financial goals, such as buying a \nhome, paying for university education, future medical expenses, repayment of loan, etc. \n \nDevelop Financial Goals \nYour financial goals can range from acquiring assets, saving \nfor emergency as well as making investments for your future \nfinancial security. The financial goals of an individual can be \ncategorized as below: \na. Basic financial goals (food, clothing, shelter, etc.) \nb. Secondary or advanced financial goals (education, \nhouse, marriage, etc.) \nc. Retirement planning  \nd. Estate planning  \n \nIndividuals can use a variety of investment, risk management and tax planning strategies \nto meet their financial goals. These goals change over an individual's lifetime and \naccordingly the financial plan should be reviewed on a regular basis for any modification \nas per change in the circumstances."
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 3,
+          "content": "Financial planning is must for every household. Financial planning goes beyond savings. \nIt is an investment with a purpose. It is a plan to save and spend future income and should \nbe carefully budgeted. \n \nThis literature provides a fair understanding of the personal finance world, explaining the \nconcept of financial planning, key concepts in financial literacy, various investment \noptions, savings and investment products, insurance and pension products, retirement \nplanning, caution against Ponzi schemes, tax saving options, investor protection \nmeasures, do’s and don’ts of investing, etc. \n \n \nThis booklet is meant for the general \ninvestors and at the end of completion \nof this module, it is expected that the \ntarget participants will get better \nunderstanding and better management \nof their personal finances to achieve \nbetter financial well-being."
+        }
+      ],
+      "current_retrieval_seconds": 0.13099,
+      "current_rerank_seconds": 2.09524,
+      "current_total_seconds": 2.22623,
+      "current_evidence_coverage": 0.4375,
+      "current_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 10,
+          "content": "accordingly the financial plan should be reviewed on a regular basis for any modification \nas per change in the circumstances. \n \nTIP: While making financial plans, one should first ensure a planned savings amount \nand then plan for meeting expenses. \n \nMr. Warren Buffett, one of world’s successful investor, has said: - “Don’t save what is \nleft after spending; spend what is left after saving.” \n \nTherefore, the basic concept that everyone should focus upon while utilising his income \nis as follows: \nIncome – Savings = Expenditure \n \nWealth is not built overnight. One needs to set specific financial goals. A good financial \ngoal should be SMART i.e. Specific, Measurable, Achievable, Realistic and Time-\nbound. \n \n Description Incorrect Approach Right Approach \nSpecific You need to know \nexactly what you \nwant to achieve \nand when you want \nit. \nI need to set aside \nmoney for my grand \ndaughter's birthday \nnext year. \nI need to set aside ₹ \n10,000/- for my grand"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 10,
+          "content": "Financial Education Booklet \n11 | P a g e  \n \nYour net worth indicates your capacity to achieve your financial goals, such as buying a \nhome, paying for university education, future medical expenses, repayment of loan, etc. \n \nDevelop Financial Goals \nYour financial goals can range from acquiring assets, saving \nfor emergency as well as making investments for your future \nfinancial security. The financial goals of an individual can be \ncategorized as below: \na. Basic financial goals (food, clothing, shelter, etc.) \nb. Secondary or advanced financial goals (education, \nhouse, marriage, etc.) \nc. Retirement planning  \nd. Estate planning  \n \nIndividuals can use a variety of investment, risk management and tax planning strategies \nto meet their financial goals. These goals change over an individual's lifetime and \naccordingly the financial plan should be reviewed on a regular basis for any modification \nas per change in the circumstances."
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 9,
+          "content": "Financial Education Booklet \n10 | P a g e  \n \nChapter 3 - Financial Planning \n \nA. Financial Planning \nFinancial planning is the process of estimating financial needs of a person and \nimplementing a comprehensive plan to meet those financial needs during his or her \nlifetime through investment. For instance, birth of a child, education, purchasing house, \nmarriage, meeting emergency situations like an illness, to meet the impact of an accident, \ndeath, or natural calamities like flood, etc.  \n \nB. Financial Planning Process \n \n \n \nDetermine Your Current Financial Situation \nIf you want to plan for the future, you need to understand your current financial position. \nYou need to understand what your incomes, expenses, assets and liabilities/debts are? \nYour net worth is simply assets you own minus liabilities you owe.  \n \nThe net worth is calculated as under: - \nAssets Liabilities \nParticulars Amount in Rupees Particulars Amount in Rupees \nCar 25,000 House Loan 20,00,000 \nBank"
+        }
+      ]
+    },
+    {
+      "id": "SEBI010",
+      "question": "What is net worth and how is it calculated?",
+      "baseline_total_seconds": 0.155424,
+      "baseline_evidence_coverage": 0.625,
+      "baseline_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 9,
+          "content": "The net worth is calculated as under: - \nAssets Liabilities \nParticulars Amount in Rupees Particulars Amount in Rupees \nCar 25,000 House Loan 20,00,000 \nBank \nBalance 5,00,000 Car Loan 10,000 \nHouse 50,00,000   \nTotal Assets 55,25,000 Total Liabilities 20,10,000 \nNet Worth \n(Assets-\nLiabilities) \n35,15,000/- (55,25,000-20,10,000)"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 9,
+          "content": "Financial Education Booklet \n10 | P a g e  \n \nChapter 3 - Financial Planning \n \nA. Financial Planning \nFinancial planning is the process of estimating financial needs of a person and \nimplementing a comprehensive plan to meet those financial needs during his or her \nlifetime through investment. For instance, birth of a child, education, purchasing house, \nmarriage, meeting emergency situations like an illness, to meet the impact of an accident, \ndeath, or natural calamities like flood, etc.  \n \nB. Financial Planning Process \n \n \n \nDetermine Your Current Financial Situation \nIf you want to plan for the future, you need to understand your current financial position. \nYou need to understand what your incomes, expenses, assets and liabilities/debts are? \nYour net worth is simply assets you own minus liabilities you owe.  \n \nThe net worth is calculated as under: - \nAssets Liabilities \nParticulars Amount in Rupees Particulars Amount in Rupees \nCar 25,000 House Loan 20,00,000 \nBank"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 10,
+          "content": "Financial Education Booklet \n11 | P a g e  \n \nYour net worth indicates your capacity to achieve your financial goals, such as buying a \nhome, paying for university education, future medical expenses, repayment of loan, etc. \n \nDevelop Financial Goals \nYour financial goals can range from acquiring assets, saving \nfor emergency as well as making investments for your future \nfinancial security. The financial goals of an individual can be \ncategorized as below: \na. Basic financial goals (food, clothing, shelter, etc.) \nb. Secondary or advanced financial goals (education, \nhouse, marriage, etc.) \nc. Retirement planning  \nd. Estate planning  \n \nIndividuals can use a variety of investment, risk management and tax planning strategies \nto meet their financial goals. These goals change over an individual's lifetime and \naccordingly the financial plan should be reviewed on a regular basis for any modification \nas per change in the circumstances."
+        }
+      ],
+      "cross_encoder_retrieval_seconds": 0.128026,
+      "cross_encoder_rerank_seconds": 2.082282,
+      "cross_encoder_total_seconds": 2.210307,
+      "cross_encoder_evidence_coverage": 0.625,
+      "cross_encoder_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 9,
+          "content": "The net worth is calculated as under: - \nAssets Liabilities \nParticulars Amount in Rupees Particulars Amount in Rupees \nCar 25,000 House Loan 20,00,000 \nBank \nBalance 5,00,000 Car Loan 10,000 \nHouse 50,00,000   \nTotal Assets 55,25,000 Total Liabilities 20,10,000 \nNet Worth \n(Assets-\nLiabilities) \n35,15,000/- (55,25,000-20,10,000)"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 9,
+          "content": "Financial Education Booklet \n10 | P a g e  \n \nChapter 3 - Financial Planning \n \nA. Financial Planning \nFinancial planning is the process of estimating financial needs of a person and \nimplementing a comprehensive plan to meet those financial needs during his or her \nlifetime through investment. For instance, birth of a child, education, purchasing house, \nmarriage, meeting emergency situations like an illness, to meet the impact of an accident, \ndeath, or natural calamities like flood, etc.  \n \nB. Financial Planning Process \n \n \n \nDetermine Your Current Financial Situation \nIf you want to plan for the future, you need to understand your current financial position. \nYou need to understand what your incomes, expenses, assets and liabilities/debts are? \nYour net worth is simply assets you own minus liabilities you owe.  \n \nThe net worth is calculated as under: - \nAssets Liabilities \nParticulars Amount in Rupees Particulars Amount in Rupees \nCar 25,000 House Loan 20,00,000 \nBank"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 10,
+          "content": "Financial Education Booklet \n11 | P a g e  \n \nYour net worth indicates your capacity to achieve your financial goals, such as buying a \nhome, paying for university education, future medical expenses, repayment of loan, etc. \n \nDevelop Financial Goals \nYour financial goals can range from acquiring assets, saving \nfor emergency as well as making investments for your future \nfinancial security. The financial goals of an individual can be \ncategorized as below: \na. Basic financial goals (food, clothing, shelter, etc.) \nb. Secondary or advanced financial goals (education, \nhouse, marriage, etc.) \nc. Retirement planning  \nd. Estate planning  \n \nIndividuals can use a variety of investment, risk management and tax planning strategies \nto meet their financial goals. These goals change over an individual's lifetime and \naccordingly the financial plan should be reviewed on a regular basis for any modification \nas per change in the circumstances."
+        }
+      ],
+      "current_retrieval_seconds": 0.191114,
+      "current_rerank_seconds": 2.161561,
+      "current_total_seconds": 2.352674,
+      "current_evidence_coverage": 0.625,
+      "current_retrieved": [
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 9,
+          "content": "The net worth is calculated as under: - \nAssets Liabilities \nParticulars Amount in Rupees Particulars Amount in Rupees \nCar 25,000 House Loan 20,00,000 \nBank \nBalance 5,00,000 Car Loan 10,000 \nHouse 50,00,000   \nTotal Assets 55,25,000 Total Liabilities 20,10,000 \nNet Worth \n(Assets-\nLiabilities) \n35,15,000/- (55,25,000-20,10,000)"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 9,
+          "content": "Financial Education Booklet \n10 | P a g e  \n \nChapter 3 - Financial Planning \n \nA. Financial Planning \nFinancial planning is the process of estimating financial needs of a person and \nimplementing a comprehensive plan to meet those financial needs during his or her \nlifetime through investment. For instance, birth of a child, education, purchasing house, \nmarriage, meeting emergency situations like an illness, to meet the impact of an accident, \ndeath, or natural calamities like flood, etc.  \n \nB. Financial Planning Process \n \n \n \nDetermine Your Current Financial Situation \nIf you want to plan for the future, you need to understand your current financial position. \nYou need to understand what your incomes, expenses, assets and liabilities/debts are? \nYour net worth is simply assets you own minus liabilities you owe.  \n \nThe net worth is calculated as under: - \nAssets Liabilities \nParticulars Amount in Rupees Particulars Amount in Rupees \nCar 25,000 House Loan 20,00,000 \nBank"
+        },
+        {
+          "source": "sebi_financial_education.pdf",
+          "page": 10,
+          "content": "Financial Education Booklet \n11 | P a g e  \n \nYour net worth indicates your capacity to achieve your financial goals, such as buying a \nhome, paying for university education, future medical expenses, repayment of loan, etc. \n \nDevelop Financial Goals \nYour financial goals can range from acquiring assets, saving \nfor emergency as well as making investments for your future \nfinancial security. The financial goals of an individual can be \ncategorized as below: \na. Basic financial goals (food, clothing, shelter, etc.) \nb. Secondary or advanced financial goals (education, \nhouse, marriage, etc.) \nc. Retirement planning  \nd. Estate planning  \n \nIndividuals can use a variety of investment, risk management and tax planning strategies \nto meet their financial goals. These goals change over an individual's lifetime and \naccordingly the financial plan should be reviewed on a regular basis for any modification \nas per change in the circumstances."
+        }
+      ]
+    },
+    {
+      "id": "GST001",
+      "question": "What CGST rate does the GST Ready Reckoner list for live horses under Schedule I?",
+      "baseline_total_seconds": 0.141088,
+      "baseline_evidence_coverage": 0.7333,
+      "baseline_retrieved": [
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 0,
+          "content": "1 \n \nDisclaimer: The GST rates in relation to certain Goods have under gone changes since the \nintroduction of GST upon the recommendation of GST Council. These changes have been given \neffect through amending notifications issued from time to time. \nOnly Notifications as published in the official Gazette of Government of India have the force of \nlaw and may be referred. \n \nThis document is only for ease of reference and relevant notification will only have \nlegal authority. \n \n1. CGST rates on goods as on 22.09.2025 [Notification No. 09/2025-Central Tax (Rate), \ndated 17th September, 2025]. \n \nSchedule I – 2.5% \n \nS. No. Chapter/Head\ning/Sub-\nheading/Tariff \nitem \nDescription of goods Rate \n(1) (2) (3)  \n1.  0101 21 00, \n0101 29 \nLive horses 2.5% \n2.  0202, 0203, \n0204, 0205, \n0206, 0207, \n0208, 0209, \n0210 \nAll goods, other than fresh or chilled, pre-packaged and \nlabelled \n2.5% \n3.  0303, 0304, \n0305, 0306, \n0307, 0308, \n0309"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 72,
+          "content": "17th September, 2025] \n \nSCHEDULE \n \nS \nNo. \nChapter / \nHeading / Sub-\nHeading / Tariff-\nItem \nDescription of goods Rate \n1.  0101 Live asses, mules and hinnies  Nil \n2.  0102 Live bovine animals Nil \n3.  0103 Live swine Nil \n4.  0104 Live sheep and goats Nil \n5.  0105 Live poultry, that is to say, fowls of the species Gallus \ndomesticus, ducks, geese, turkeys and guinea fowls \nNil \n6.  0106 Other live animals such as Mammals, Birds, Insects Nil \n7.  0201 Meat of bovine animals, fresh or chilled Nil \n8.  0203, 0204, 0205, \n0206, 0207, 0208, \n0209 \nAll goods, fresh or chilled Nil"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 68,
+          "content": "chapter/ heading/ sub heading or tariff item \nelsewhere in this notification. \n9% \n639.  Any Chapter Goods which are not specified in Schedule I, III, IV, V, VI \nor VII \n9% \n640.  9804 All dutiable articles intended for personal use 9% \n \nSchedule III– 20% \n \nS. No. Chapter / \nHeading / \nSub-\nheading / \nTariff item \nDescription of Goods Rate \n(1) (2) (3)  \n1.  2202 10 All goods (including aerated waters), containing added sugar or \nother sweetening matter or flavoured  \n20%"
+        }
+      ],
+      "cross_encoder_retrieval_seconds": 0.202845,
+      "cross_encoder_rerank_seconds": 1.058831,
+      "cross_encoder_total_seconds": 1.261676,
+      "cross_encoder_evidence_coverage": 0.8,
+      "cross_encoder_retrieved": [
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 0,
+          "content": "1 \n \nDisclaimer: The GST rates in relation to certain Goods have under gone changes since the \nintroduction of GST upon the recommendation of GST Council. These changes have been given \neffect through amending notifications issued from time to time. \nOnly Notifications as published in the official Gazette of Government of India have the force of \nlaw and may be referred. \n \nThis document is only for ease of reference and relevant notification will only have \nlegal authority. \n \n1. CGST rates on goods as on 22.09.2025 [Notification No. 09/2025-Central Tax (Rate), \ndated 17th September, 2025]. \n \nSchedule I – 2.5% \n \nS. No. Chapter/Head\ning/Sub-\nheading/Tariff \nitem \nDescription of goods Rate \n(1) (2) (3)  \n1.  0101 21 00, \n0101 29 \nLive horses 2.5% \n2.  0202, 0203, \n0204, 0205, \n0206, 0207, \n0208, 0209, \n0210 \nAll goods, other than fresh or chilled, pre-packaged and \nlabelled \n2.5% \n3.  0303, 0304, \n0305, 0306, \n0307, 0308, \n0309"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 85,
+          "content": "such goods and partly for effecting other supplies eligible for input tax \ncredits, is reversed as if supply of such goods is an exempt supply and \nattracts provisions of sub-section (2) of section 17 of the Central Goods \nand Services Tax Act, 2017 (12 of 2017) and the rules made thereunder. \n \n2. This notification shall come into force on the 1st day of April, 2022. \n \n4. CGST Rates on Goods as on 22.09.2025 [Notification No. 14/2025-Central Tax (Rate) \ndated 17th September, 2025] \nSCHEDULE \n \nSl. \nNo. \nTariff item, sub-heading, \nheading or Chapter \nDescription Rate \n(1) (2) (3) (4) \n1. 6815 Fly ash bricks; Fly ash aggregates; Fly ash blocks 6% \n2. 6901 00 10 Bricks of fossil meals or similar siliceous earths 6% \n3. 6904 10 00 Building bricks 6% \n4. 6905 10 00 Earthen or roofing tiles 6% \n \nExplanation. — For the purposes of this notification, — \n \n(a) the expressions \"tariff item\", \"sub-heading\", \"heading\" and \"Chapter\" shall mean respectively"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 72,
+          "content": "17th September, 2025] \n \nSCHEDULE \n \nS \nNo. \nChapter / \nHeading / Sub-\nHeading / Tariff-\nItem \nDescription of goods Rate \n1.  0101 Live asses, mules and hinnies  Nil \n2.  0102 Live bovine animals Nil \n3.  0103 Live swine Nil \n4.  0104 Live sheep and goats Nil \n5.  0105 Live poultry, that is to say, fowls of the species Gallus \ndomesticus, ducks, geese, turkeys and guinea fowls \nNil \n6.  0106 Other live animals such as Mammals, Birds, Insects Nil \n7.  0201 Meat of bovine animals, fresh or chilled Nil \n8.  0203, 0204, 0205, \n0206, 0207, 0208, \n0209 \nAll goods, fresh or chilled Nil"
+        }
+      ],
+      "current_retrieval_seconds": 0.157055,
+      "current_rerank_seconds": 0.941409,
+      "current_total_seconds": 1.098464,
+      "current_evidence_coverage": 0.7333,
+      "current_retrieved": [
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 0,
+          "content": "1 \n \nDisclaimer: The GST rates in relation to certain Goods have under gone changes since the \nintroduction of GST upon the recommendation of GST Council. These changes have been given \neffect through amending notifications issued from time to time. \nOnly Notifications as published in the official Gazette of Government of India have the force of \nlaw and may be referred. \n \nThis document is only for ease of reference and relevant notification will only have \nlegal authority. \n \n1. CGST rates on goods as on 22.09.2025 [Notification No. 09/2025-Central Tax (Rate), \ndated 17th September, 2025]. \n \nSchedule I – 2.5% \n \nS. No. Chapter/Head\ning/Sub-\nheading/Tariff \nitem \nDescription of goods Rate \n(1) (2) (3)  \n1.  0101 21 00, \n0101 29 \nLive horses 2.5% \n2.  0202, 0203, \n0204, 0205, \n0206, 0207, \n0208, 0209, \n0210 \nAll goods, other than fresh or chilled, pre-packaged and \nlabelled \n2.5% \n3.  0303, 0304, \n0305, 0306, \n0307, 0308, \n0309"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 72,
+          "content": "17th September, 2025] \n \nSCHEDULE \n \nS \nNo. \nChapter / \nHeading / Sub-\nHeading / Tariff-\nItem \nDescription of goods Rate \n1.  0101 Live asses, mules and hinnies  Nil \n2.  0102 Live bovine animals Nil \n3.  0103 Live swine Nil \n4.  0104 Live sheep and goats Nil \n5.  0105 Live poultry, that is to say, fowls of the species Gallus \ndomesticus, ducks, geese, turkeys and guinea fowls \nNil \n6.  0106 Other live animals such as Mammals, Birds, Insects Nil \n7.  0201 Meat of bovine animals, fresh or chilled Nil \n8.  0203, 0204, 0205, \n0206, 0207, 0208, \n0209 \nAll goods, fresh or chilled Nil"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 68,
+          "content": "chapter/ heading/ sub heading or tariff item \nelsewhere in this notification. \n9% \n639.  Any Chapter Goods which are not specified in Schedule I, III, IV, V, VI \nor VII \n9% \n640.  9804 All dutiable articles intended for personal use 9% \n \nSchedule III– 20% \n \nS. No. Chapter / \nHeading / \nSub-\nheading / \nTariff item \nDescription of Goods Rate \n(1) (2) (3)  \n1.  2202 10 All goods (including aerated waters), containing added sugar or \nother sweetening matter or flavoured  \n20%"
+        }
+      ]
+    },
+    {
+      "id": "GST002",
+      "question": "What CGST rate is listed for butter and ghee under Schedule I?",
+      "baseline_total_seconds": 0.265098,
+      "baseline_evidence_coverage": 0.7222,
+      "baseline_retrieved": [
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 0,
+          "content": "added sugar or other sweetening matter, not elsewhere \nspecified or included \n2.5% \n7.  0405 \n \nButter and other fats and oils derived from milk, \nincluding ghee; dairy spreads \n2.5% \n8.  0406 Cheese, other than chena or paneer 2.5% \n9.  0408 Birds' eggs, not in shell, and egg yolks, fresh, dried, \ncooked by steaming or by boiling in water, moulded, \nfrozen or otherwise preserved, whether or not containing \nadded sugar or other sweetening matter.  \n2.5%"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 68,
+          "content": "chapter/ heading/ sub heading or tariff item \nelsewhere in this notification. \n9% \n639.  Any Chapter Goods which are not specified in Schedule I, III, IV, V, VI \nor VII \n9% \n640.  9804 All dutiable articles intended for personal use 9% \n \nSchedule III– 20% \n \nS. No. Chapter / \nHeading / \nSub-\nheading / \nTariff item \nDescription of Goods Rate \n(1) (2) (3)  \n1.  2202 10 All goods (including aerated waters), containing added sugar or \nother sweetening matter or flavoured  \n20%"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 0,
+          "content": "2.  0202, 0203, \n0204, 0205, \n0206, 0207, \n0208, 0209, \n0210 \nAll goods, other than fresh or chilled, pre-packaged and \nlabelled \n2.5% \n3.  0303, 0304, \n0305, 0306, \n0307, 0308, \n0309 \nAll goods, other than fresh or chilled, pre-packaged and \nlabelled \n2.5% \n4.  0402 Milk and cream, concentrated or containing added sugar \nor other sweetening matter, including condensed milk \n2.5% \n5.  0403 \n \nYoghurt; Cream, kephir and other fermented or acidified \nmilk and cream, whether or not concentrated or \ncontaining added sugar or other sweetening matter or \nflavored or containing added fruit, nuts or cocoa; Pre-\npackaged and labelled Curd, Lassi and Butter  milk \n2.5% \n6.  0404 Whey, whether or not concentrated or containing added \nsugar or other sweetening matter; products consisting of \nnatural milk constituents, whether or not containing \nadded sugar or other sweetening matter, not elsewhere \nspecified or included \n2.5% \n7.  0405 \n \nButter and other fats and oils derived from milk,"
+        }
+      ],
+      "cross_encoder_retrieval_seconds": 0.215963,
+      "cross_encoder_rerank_seconds": 1.039275,
+      "cross_encoder_total_seconds": 1.255238,
+      "cross_encoder_evidence_coverage": 0.3889,
+      "cross_encoder_retrieved": [
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 0,
+          "content": "1 \n \nDisclaimer: The GST rates in relation to certain Goods have under gone changes since the \nintroduction of GST upon the recommendation of GST Council. These changes have been given \neffect through amending notifications issued from time to time. \nOnly Notifications as published in the official Gazette of Government of India have the force of \nlaw and may be referred. \n \nThis document is only for ease of reference and relevant notification will only have \nlegal authority. \n \n1. CGST rates on goods as on 22.09.2025 [Notification No. 09/2025-Central Tax (Rate), \ndated 17th September, 2025]. \n \nSchedule I – 2.5% \n \nS. No. Chapter/Head\ning/Sub-\nheading/Tariff \nitem \nDescription of goods Rate \n(1) (2) (3)  \n1.  0101 21 00, \n0101 29 \nLive horses 2.5% \n2.  0202, 0203, \n0204, 0205, \n0206, 0207, \n0208, 0209, \n0210 \nAll goods, other than fresh or chilled, pre-packaged and \nlabelled \n2.5% \n3.  0303, 0304, \n0305, 0306, \n0307, 0308, \n0309"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 85,
+          "content": "such goods and partly for effecting other supplies eligible for input tax \ncredits, is reversed as if supply of such goods is an exempt supply and \nattracts provisions of sub-section (2) of section 17 of the Central Goods \nand Services Tax Act, 2017 (12 of 2017) and the rules made thereunder. \n \n2. This notification shall come into force on the 1st day of April, 2022. \n \n4. CGST Rates on Goods as on 22.09.2025 [Notification No. 14/2025-Central Tax (Rate) \ndated 17th September, 2025] \nSCHEDULE \n \nSl. \nNo. \nTariff item, sub-heading, \nheading or Chapter \nDescription Rate \n(1) (2) (3) (4) \n1. 6815 Fly ash bricks; Fly ash aggregates; Fly ash blocks 6% \n2. 6901 00 10 Bricks of fossil meals or similar siliceous earths 6% \n3. 6904 10 00 Building bricks 6% \n4. 6905 10 00 Earthen or roofing tiles 6% \n \nExplanation. — For the purposes of this notification, — \n \n(a) the expressions \"tariff item\", \"sub-heading\", \"heading\" and \"Chapter\" shall mean respectively"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 68,
+          "content": "chapter/ heading/ sub heading or tariff item \nelsewhere in this notification. \n9% \n639.  Any Chapter Goods which are not specified in Schedule I, III, IV, V, VI \nor VII \n9% \n640.  9804 All dutiable articles intended for personal use 9% \n \nSchedule III– 20% \n \nS. No. Chapter / \nHeading / \nSub-\nheading / \nTariff item \nDescription of Goods Rate \n(1) (2) (3)  \n1.  2202 10 All goods (including aerated waters), containing added sugar or \nother sweetening matter or flavoured  \n20%"
+        }
+      ],
+      "current_retrieval_seconds": 0.131658,
+      "current_rerank_seconds": 1.588338,
+      "current_total_seconds": 1.719995,
+      "current_evidence_coverage": 0.7778,
+      "current_retrieved": [
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 0,
+          "content": "added sugar or other sweetening matter, not elsewhere \nspecified or included \n2.5% \n7.  0405 \n \nButter and other fats and oils derived from milk, \nincluding ghee; dairy spreads \n2.5% \n8.  0406 Cheese, other than chena or paneer 2.5% \n9.  0408 Birds' eggs, not in shell, and egg yolks, fresh, dried, \ncooked by steaming or by boiling in water, moulded, \nfrozen or otherwise preserved, whether or not containing \nadded sugar or other sweetening matter.  \n2.5%"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 0,
+          "content": "1 \n \nDisclaimer: The GST rates in relation to certain Goods have under gone changes since the \nintroduction of GST upon the recommendation of GST Council. These changes have been given \neffect through amending notifications issued from time to time. \nOnly Notifications as published in the official Gazette of Government of India have the force of \nlaw and may be referred. \n \nThis document is only for ease of reference and relevant notification will only have \nlegal authority. \n \n1. CGST rates on goods as on 22.09.2025 [Notification No. 09/2025-Central Tax (Rate), \ndated 17th September, 2025]. \n \nSchedule I – 2.5% \n \nS. No. Chapter/Head\ning/Sub-\nheading/Tariff \nitem \nDescription of goods Rate \n(1) (2) (3)  \n1.  0101 21 00, \n0101 29 \nLive horses 2.5% \n2.  0202, 0203, \n0204, 0205, \n0206, 0207, \n0208, 0209, \n0210 \nAll goods, other than fresh or chilled, pre-packaged and \nlabelled \n2.5% \n3.  0303, 0304, \n0305, 0306, \n0307, 0308, \n0309"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 68,
+          "content": "chapter/ heading/ sub heading or tariff item \nelsewhere in this notification. \n9% \n639.  Any Chapter Goods which are not specified in Schedule I, III, IV, V, VI \nor VII \n9% \n640.  9804 All dutiable articles intended for personal use 9% \n \nSchedule III– 20% \n \nS. No. Chapter / \nHeading / \nSub-\nheading / \nTariff item \nDescription of Goods Rate \n(1) (2) (3)  \n1.  2202 10 All goods (including aerated waters), containing added sugar or \nother sweetening matter or flavoured  \n20%"
+        }
+      ]
+    },
+    {
+      "id": "GST003",
+      "question": "What CGST rate is listed for artificial honey under Schedule II?",
+      "baseline_total_seconds": 0.422482,
+      "baseline_evidence_coverage": 0.6667,
+      "baseline_retrieved": [
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 27,
+          "content": "blind \n  (7) Assistive listening devices, audiometers \n  (8) External catheters, special jelly cushions to prevent bed sores, stair lift, urine \ncollection bags \n  (9) Instruments and implants for severely physically handicapped patients and joints \nreplacement and spinal instruments and implants including bone cement. \n  \nSchedule II – 9% \n \nS. No. Chapter / \nHeading / Sub-\nHeading /  \nTariff item \nDescription of goods Rate \n(1) (2) (3)  \n1.  1702 Artificial honey, whether or not mixed with natural honey 9% \n2.  2207 Ethyl alcohol and other spirits, denatured, of any strength \n[other than ethyl alcohol supplied to Oil Marketing \nCompanies or petroleum refineries for blending with motor \nspirit (petrol)]  \n9% \n3.  22071012 Spirits for industrial use 9% \n4.  2209 Vinegar and substitutes for vinegar obtained from acetic \nacid \n9% \n5.  24041200 Products containing nicotine and intended for inhalation \nwithout combustion \n9%"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 68,
+          "content": "chapter/ heading/ sub heading or tariff item \nelsewhere in this notification. \n9% \n639.  Any Chapter Goods which are not specified in Schedule I, III, IV, V, VI \nor VII \n9% \n640.  9804 All dutiable articles intended for personal use 9% \n \nSchedule III– 20% \n \nS. No. Chapter / \nHeading / \nSub-\nheading / \nTariff item \nDescription of Goods Rate \n(1) (2) (3)  \n1.  2202 10 All goods (including aerated waters), containing added sugar or \nother sweetening matter or flavoured  \n20%"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 1,
+          "content": "2 \n \n10.  0409 Natural honey, pre-packaged and labelled 2.5% \n11.  0410 Insects and other edible products of animal origin, not \nelsewhere specified or included \n2.5% \n12.  0502 Pigs', hogs' or boars' bristles and hair; badger hair and \nother brush making hair; waste of such bristles or hair. \n2.5% \n13.  0504 All goods, other than fresh or chilled, pre-packaged and \nlabelled \n2.5% \n14.  0505 Skins and other parts of birds, with their feathers or \ndown, feathers and parts of feathers (whether or not with \ntrimmed edges) and down, not further worked than \ncleaned, disinfected or treated for preservation; powder \nand waste of feathers or parts of feathers \n2.5% \n15.  0507 (Except \n050790) \nIvory, tortoise-shell, whalebone and whalebone hair, \nhorns, unworked or simply prepared but not cut to shape; \npowder and waste of these products. \n2.5% \n16.  0508 Coral and similar materials, unworked or simply prepared \nbut not otherwise worked; shells of molluscs, crustaceans"
+        }
+      ],
+      "cross_encoder_retrieval_seconds": 0.13509,
+      "cross_encoder_rerank_seconds": 1.011589,
+      "cross_encoder_total_seconds": 1.146679,
+      "cross_encoder_evidence_coverage": 0.75,
+      "cross_encoder_retrieved": [
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 27,
+          "content": "blind \n  (7) Assistive listening devices, audiometers \n  (8) External catheters, special jelly cushions to prevent bed sores, stair lift, urine \ncollection bags \n  (9) Instruments and implants for severely physically handicapped patients and joints \nreplacement and spinal instruments and implants including bone cement. \n  \nSchedule II – 9% \n \nS. No. Chapter / \nHeading / Sub-\nHeading /  \nTariff item \nDescription of goods Rate \n(1) (2) (3)  \n1.  1702 Artificial honey, whether or not mixed with natural honey 9% \n2.  2207 Ethyl alcohol and other spirits, denatured, of any strength \n[other than ethyl alcohol supplied to Oil Marketing \nCompanies or petroleum refineries for blending with motor \nspirit (petrol)]  \n9% \n3.  22071012 Spirits for industrial use 9% \n4.  2209 Vinegar and substitutes for vinegar obtained from acetic \nacid \n9% \n5.  24041200 Products containing nicotine and intended for inhalation \nwithout combustion \n9%"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 0,
+          "content": "1 \n \nDisclaimer: The GST rates in relation to certain Goods have under gone changes since the \nintroduction of GST upon the recommendation of GST Council. These changes have been given \neffect through amending notifications issued from time to time. \nOnly Notifications as published in the official Gazette of Government of India have the force of \nlaw and may be referred. \n \nThis document is only for ease of reference and relevant notification will only have \nlegal authority. \n \n1. CGST rates on goods as on 22.09.2025 [Notification No. 09/2025-Central Tax (Rate), \ndated 17th September, 2025]. \n \nSchedule I – 2.5% \n \nS. No. Chapter/Head\ning/Sub-\nheading/Tariff \nitem \nDescription of goods Rate \n(1) (2) (3)  \n1.  0101 21 00, \n0101 29 \nLive horses 2.5% \n2.  0202, 0203, \n0204, 0205, \n0206, 0207, \n0208, 0209, \n0210 \nAll goods, other than fresh or chilled, pre-packaged and \nlabelled \n2.5% \n3.  0303, 0304, \n0305, 0306, \n0307, 0308, \n0309"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 68,
+          "content": "chapter/ heading/ sub heading or tariff item \nelsewhere in this notification. \n9% \n639.  Any Chapter Goods which are not specified in Schedule I, III, IV, V, VI \nor VII \n9% \n640.  9804 All dutiable articles intended for personal use 9% \n \nSchedule III– 20% \n \nS. No. Chapter / \nHeading / \nSub-\nheading / \nTariff item \nDescription of Goods Rate \n(1) (2) (3)  \n1.  2202 10 All goods (including aerated waters), containing added sugar or \nother sweetening matter or flavoured  \n20%"
+        }
+      ],
+      "current_retrieval_seconds": 0.130937,
+      "current_rerank_seconds": 0.923864,
+      "current_total_seconds": 1.054801,
+      "current_evidence_coverage": 0.6667,
+      "current_retrieved": [
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 27,
+          "content": "blind \n  (7) Assistive listening devices, audiometers \n  (8) External catheters, special jelly cushions to prevent bed sores, stair lift, urine \ncollection bags \n  (9) Instruments and implants for severely physically handicapped patients and joints \nreplacement and spinal instruments and implants including bone cement. \n  \nSchedule II – 9% \n \nS. No. Chapter / \nHeading / Sub-\nHeading /  \nTariff item \nDescription of goods Rate \n(1) (2) (3)  \n1.  1702 Artificial honey, whether or not mixed with natural honey 9% \n2.  2207 Ethyl alcohol and other spirits, denatured, of any strength \n[other than ethyl alcohol supplied to Oil Marketing \nCompanies or petroleum refineries for blending with motor \nspirit (petrol)]  \n9% \n3.  22071012 Spirits for industrial use 9% \n4.  2209 Vinegar and substitutes for vinegar obtained from acetic \nacid \n9% \n5.  24041200 Products containing nicotine and intended for inhalation \nwithout combustion \n9%"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 68,
+          "content": "chapter/ heading/ sub heading or tariff item \nelsewhere in this notification. \n9% \n639.  Any Chapter Goods which are not specified in Schedule I, III, IV, V, VI \nor VII \n9% \n640.  9804 All dutiable articles intended for personal use 9% \n \nSchedule III– 20% \n \nS. No. Chapter / \nHeading / \nSub-\nheading / \nTariff item \nDescription of Goods Rate \n(1) (2) (3)  \n1.  2202 10 All goods (including aerated waters), containing added sugar or \nother sweetening matter or flavoured  \n20%"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 1,
+          "content": "2 \n \n10.  0409 Natural honey, pre-packaged and labelled 2.5% \n11.  0410 Insects and other edible products of animal origin, not \nelsewhere specified or included \n2.5% \n12.  0502 Pigs', hogs' or boars' bristles and hair; badger hair and \nother brush making hair; waste of such bristles or hair. \n2.5% \n13.  0504 All goods, other than fresh or chilled, pre-packaged and \nlabelled \n2.5% \n14.  0505 Skins and other parts of birds, with their feathers or \ndown, feathers and parts of feathers (whether or not with \ntrimmed edges) and down, not further worked than \ncleaned, disinfected or treated for preservation; powder \nand waste of feathers or parts of feathers \n2.5% \n15.  0507 (Except \n050790) \nIvory, tortoise-shell, whalebone and whalebone hair, \nhorns, unworked or simply prepared but not cut to shape; \npowder and waste of these products. \n2.5% \n16.  0508 Coral and similar materials, unworked or simply prepared \nbut not otherwise worked; shells of molluscs, crustaceans"
+        }
+      ]
+    },
+    {
+      "id": "GST004",
+      "question": "What CGST rate is listed for vinegar under heading 2209?",
+      "baseline_total_seconds": 0.171548,
+      "baseline_evidence_coverage": 0.8,
+      "baseline_retrieved": [
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 27,
+          "content": "blind \n  (7) Assistive listening devices, audiometers \n  (8) External catheters, special jelly cushions to prevent bed sores, stair lift, urine \ncollection bags \n  (9) Instruments and implants for severely physically handicapped patients and joints \nreplacement and spinal instruments and implants including bone cement. \n  \nSchedule II – 9% \n \nS. No. Chapter / \nHeading / Sub-\nHeading /  \nTariff item \nDescription of goods Rate \n(1) (2) (3)  \n1.  1702 Artificial honey, whether or not mixed with natural honey 9% \n2.  2207 Ethyl alcohol and other spirits, denatured, of any strength \n[other than ethyl alcohol supplied to Oil Marketing \nCompanies or petroleum refineries for blending with motor \nspirit (petrol)]  \n9% \n3.  22071012 Spirits for industrial use 9% \n4.  2209 Vinegar and substitutes for vinegar obtained from acetic \nacid \n9% \n5.  24041200 Products containing nicotine and intended for inhalation \nwithout combustion \n9%"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 68,
+          "content": "chapter/ heading/ sub heading or tariff item \nelsewhere in this notification. \n9% \n639.  Any Chapter Goods which are not specified in Schedule I, III, IV, V, VI \nor VII \n9% \n640.  9804 All dutiable articles intended for personal use 9% \n \nSchedule III– 20% \n \nS. No. Chapter / \nHeading / \nSub-\nheading / \nTariff item \nDescription of Goods Rate \n(1) (2) (3)  \n1.  2202 10 All goods (including aerated waters), containing added sugar or \nother sweetening matter or flavoured  \n20%"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 7,
+          "content": "vinegar or acetic acid, frozen, other than products of \nheading 2006 \n2.5% \n129.  2005 Other vegetables prepared or preserved otherwise than by \nvinegar or acetic acid, not frozen, other than products of \nheading 2006 \n2.5% \n130.  2006 Vegetables, fruit, nuts, fruit-peel and other parts of plants, \npreserved by sugar (drained, glacé or crystallised) \n2.5% \n131.  2007 Jams, fruit jellies, marmalades, fruit or nut purée and fruit \nor nut pastes, obtained by cooking, whether or not \ncontaining added sugar or other sweetening matter \n2.5% \n132.  2008 Fruit, nuts and other edible parts of plants, otherwise \nprepared or preserved, whether or not containing added \nsugar or other sweetening matter or spirit, not elsewhere \nspecified or included; such as Ground-nuts, Cashew nut, \nroasted, salted or roasted and salted, Other roasted nuts \nand seeds, squash of Mango, Lemon, Orange, Pineapple \nor other fruits \n2.5% \n133.  2009 Fruit or  nut juices (including  grape  must)  and"
+        }
+      ],
+      "cross_encoder_retrieval_seconds": 0.170915,
+      "cross_encoder_rerank_seconds": 0.984091,
+      "cross_encoder_total_seconds": 1.155006,
+      "cross_encoder_evidence_coverage": 0.8,
+      "cross_encoder_retrieved": [
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 27,
+          "content": "blind \n  (7) Assistive listening devices, audiometers \n  (8) External catheters, special jelly cushions to prevent bed sores, stair lift, urine \ncollection bags \n  (9) Instruments and implants for severely physically handicapped patients and joints \nreplacement and spinal instruments and implants including bone cement. \n  \nSchedule II – 9% \n \nS. No. Chapter / \nHeading / Sub-\nHeading /  \nTariff item \nDescription of goods Rate \n(1) (2) (3)  \n1.  1702 Artificial honey, whether or not mixed with natural honey 9% \n2.  2207 Ethyl alcohol and other spirits, denatured, of any strength \n[other than ethyl alcohol supplied to Oil Marketing \nCompanies or petroleum refineries for blending with motor \nspirit (petrol)]  \n9% \n3.  22071012 Spirits for industrial use 9% \n4.  2209 Vinegar and substitutes for vinegar obtained from acetic \nacid \n9% \n5.  24041200 Products containing nicotine and intended for inhalation \nwithout combustion \n9%"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 0,
+          "content": "1 \n \nDisclaimer: The GST rates in relation to certain Goods have under gone changes since the \nintroduction of GST upon the recommendation of GST Council. These changes have been given \neffect through amending notifications issued from time to time. \nOnly Notifications as published in the official Gazette of Government of India have the force of \nlaw and may be referred. \n \nThis document is only for ease of reference and relevant notification will only have \nlegal authority. \n \n1. CGST rates on goods as on 22.09.2025 [Notification No. 09/2025-Central Tax (Rate), \ndated 17th September, 2025]. \n \nSchedule I – 2.5% \n \nS. No. Chapter/Head\ning/Sub-\nheading/Tariff \nitem \nDescription of goods Rate \n(1) (2) (3)  \n1.  0101 21 00, \n0101 29 \nLive horses 2.5% \n2.  0202, 0203, \n0204, 0205, \n0206, 0207, \n0208, 0209, \n0210 \nAll goods, other than fresh or chilled, pre-packaged and \nlabelled \n2.5% \n3.  0303, 0304, \n0305, 0306, \n0307, 0308, \n0309"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 68,
+          "content": "chapter/ heading/ sub heading or tariff item \nelsewhere in this notification. \n9% \n639.  Any Chapter Goods which are not specified in Schedule I, III, IV, V, VI \nor VII \n9% \n640.  9804 All dutiable articles intended for personal use 9% \n \nSchedule III– 20% \n \nS. No. Chapter / \nHeading / \nSub-\nheading / \nTariff item \nDescription of Goods Rate \n(1) (2) (3)  \n1.  2202 10 All goods (including aerated waters), containing added sugar or \nother sweetening matter or flavoured  \n20%"
+        }
+      ],
+      "current_retrieval_seconds": 0.132565,
+      "current_rerank_seconds": 0.850578,
+      "current_total_seconds": 0.983142,
+      "current_evidence_coverage": 0.8,
+      "current_retrieved": [
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 27,
+          "content": "blind \n  (7) Assistive listening devices, audiometers \n  (8) External catheters, special jelly cushions to prevent bed sores, stair lift, urine \ncollection bags \n  (9) Instruments and implants for severely physically handicapped patients and joints \nreplacement and spinal instruments and implants including bone cement. \n  \nSchedule II – 9% \n \nS. No. Chapter / \nHeading / Sub-\nHeading /  \nTariff item \nDescription of goods Rate \n(1) (2) (3)  \n1.  1702 Artificial honey, whether or not mixed with natural honey 9% \n2.  2207 Ethyl alcohol and other spirits, denatured, of any strength \n[other than ethyl alcohol supplied to Oil Marketing \nCompanies or petroleum refineries for blending with motor \nspirit (petrol)]  \n9% \n3.  22071012 Spirits for industrial use 9% \n4.  2209 Vinegar and substitutes for vinegar obtained from acetic \nacid \n9% \n5.  24041200 Products containing nicotine and intended for inhalation \nwithout combustion \n9%"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 68,
+          "content": "chapter/ heading/ sub heading or tariff item \nelsewhere in this notification. \n9% \n639.  Any Chapter Goods which are not specified in Schedule I, III, IV, V, VI \nor VII \n9% \n640.  9804 All dutiable articles intended for personal use 9% \n \nSchedule III– 20% \n \nS. No. Chapter / \nHeading / \nSub-\nheading / \nTariff item \nDescription of Goods Rate \n(1) (2) (3)  \n1.  2202 10 All goods (including aerated waters), containing added sugar or \nother sweetening matter or flavoured  \n20%"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 7,
+          "content": "vinegar or acetic acid, frozen, other than products of \nheading 2006 \n2.5% \n129.  2005 Other vegetables prepared or preserved otherwise than by \nvinegar or acetic acid, not frozen, other than products of \nheading 2006 \n2.5% \n130.  2006 Vegetables, fruit, nuts, fruit-peel and other parts of plants, \npreserved by sugar (drained, glacé or crystallised) \n2.5% \n131.  2007 Jams, fruit jellies, marmalades, fruit or nut purée and fruit \nor nut pastes, obtained by cooking, whether or not \ncontaining added sugar or other sweetening matter \n2.5% \n132.  2008 Fruit, nuts and other edible parts of plants, otherwise \nprepared or preserved, whether or not containing added \nsugar or other sweetening matter or spirit, not elsewhere \nspecified or included; such as Ground-nuts, Cashew nut, \nroasted, salted or roasted and salted, Other roasted nuts \nand seeds, squash of Mango, Lemon, Orange, Pineapple \nor other fruits \n2.5% \n133.  2009 Fruit or  nut juices (including  grape  must)  and"
+        }
+      ]
+    },
+    {
+      "id": "GST005",
+      "question": "Does the GST Ready Reckoner itself have legal authority, and what should users consult?",
+      "baseline_total_seconds": 0.29117,
+      "baseline_evidence_coverage": 0.7391,
+      "baseline_retrieved": [
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 0,
+          "content": "1 \n \nDisclaimer: The GST rates in relation to certain Goods have under gone changes since the \nintroduction of GST upon the recommendation of GST Council. These changes have been given \neffect through amending notifications issued from time to time. \nOnly Notifications as published in the official Gazette of Government of India have the force of \nlaw and may be referred. \n \nThis document is only for ease of reference and relevant notification will only have \nlegal authority. \n \n1. CGST rates on goods as on 22.09.2025 [Notification No. 09/2025-Central Tax (Rate), \ndated 17th September, 2025]. \n \nSchedule I – 2.5% \n \nS. No. Chapter/Head\ning/Sub-\nheading/Tariff \nitem \nDescription of goods Rate \n(1) (2) (3)  \n1.  0101 21 00, \n0101 29 \nLive horses 2.5% \n2.  0202, 0203, \n0204, 0205, \n0206, 0207, \n0208, 0209, \n0210 \nAll goods, other than fresh or chilled, pre-packaged and \nlabelled \n2.5% \n3.  0303, 0304, \n0305, 0306, \n0307, 0308, \n0309"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 79,
+          "content": "2009 (1 of 2010) where, the package in which the commodity is pre-packed \nor a label securely affixed thereto is required to bear the declarations under \nthe provisions of the Legal Metrology Act, 2009 (1 of 2010) and the rules \nmade thereunder; \n(iii) ―tariff item‖, ―sub-heading‖ ―heading‖ and ―Chapter‖ shall mean \nrespectively a tariff item, heading, sub-heading and Chapter as specified in \nthe First Schedule to the Customs Tariff Act, 1975 (51 of 1975); \n(iv) ―Government entity‖ shall mean an authority or a board or any other body \nincluding a society, trust, corporation, which is- \n(a) set up by an Act of Parliament or State Legislature; or \n(b) established by any Government,  \nwith 90 percent or more participation by way of equity or control, to carry \nout a function entrusted by the Central Government, State government, \nUnion territory or a local authority;"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 72,
+          "content": "Customs Tariff Act, 1975 (51 of 1975); \n \n(b) the rules for the interpretation of the First Schedule to the Customs Tariff Act, 1975 \n(51 of 1975) including the Section and Chapter Notes and the General Explanatory Notes \nof the First Schedule shall, so far as may be, apply to the interpretation of this notification; \n \n(c) the words and expressions used and not defined in this notification, but defined in \nthe Central Goods and Service Tax Act, 2017 (12 of 2017), the Integrated Goods and \nServices Tax Act, 2017 (13 of 2017) and the Union Territory Goods and Services Tax Act, \n2017 (14 of 2017), shall have the same meanings as assigned to them in those Acts. \n \n2.  This notification shall come into force with effect from the 22nd day of September, 2025. \n \n2. Exempted Goods as on 22.09.2025 [Notification No. 10/2025-Central Tax (Rate) dated \n17th September, 2025] \n \nSCHEDULE \n \nS \nNo. \nChapter / \nHeading / Sub-\nHeading / Tariff-\nItem \nDescription of goods Rate"
+        }
+      ],
+      "cross_encoder_retrieval_seconds": 0.169392,
+      "cross_encoder_rerank_seconds": 1.390435,
+      "cross_encoder_total_seconds": 1.559827,
+      "cross_encoder_evidence_coverage": 0.7826,
+      "cross_encoder_retrieved": [
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 0,
+          "content": "1 \n \nDisclaimer: The GST rates in relation to certain Goods have under gone changes since the \nintroduction of GST upon the recommendation of GST Council. These changes have been given \neffect through amending notifications issued from time to time. \nOnly Notifications as published in the official Gazette of Government of India have the force of \nlaw and may be referred. \n \nThis document is only for ease of reference and relevant notification will only have \nlegal authority. \n \n1. CGST rates on goods as on 22.09.2025 [Notification No. 09/2025-Central Tax (Rate), \ndated 17th September, 2025]. \n \nSchedule I – 2.5% \n \nS. No. Chapter/Head\ning/Sub-\nheading/Tariff \nitem \nDescription of goods Rate \n(1) (2) (3)  \n1.  0101 21 00, \n0101 29 \nLive horses 2.5% \n2.  0202, 0203, \n0204, 0205, \n0206, 0207, \n0208, 0209, \n0210 \nAll goods, other than fresh or chilled, pre-packaged and \nlabelled \n2.5% \n3.  0303, 0304, \n0305, 0306, \n0307, 0308, \n0309"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 79,
+          "content": "2009 (1 of 2010) where, the package in which the commodity is pre-packed \nor a label securely affixed thereto is required to bear the declarations under \nthe provisions of the Legal Metrology Act, 2009 (1 of 2010) and the rules \nmade thereunder; \n(iii) ―tariff item‖, ―sub-heading‖ ―heading‖ and ―Chapter‖ shall mean \nrespectively a tariff item, heading, sub-heading and Chapter as specified in \nthe First Schedule to the Customs Tariff Act, 1975 (51 of 1975); \n(iv) ―Government entity‖ shall mean an authority or a board or any other body \nincluding a society, trust, corporation, which is- \n(a) set up by an Act of Parliament or State Legislature; or \n(b) established by any Government,  \nwith 90 percent or more participation by way of equity or control, to carry \nout a function entrusted by the Central Government, State government, \nUnion territory or a local authority;"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 72,
+          "content": "73 \n \nbox, jar, bottle, bag, or carton, drum, barrel, or canister) designed to hold a pre-\ndetermined quantity or number, which is indicated on such package; \n \n(ii) ―pre-packaged and labelled‖ means all commodities that are intended for retail \nsale and containing not more than 25 kg or 25 litre, which are ―pre-packed‖ as defined \nin clause (l) of section 2 of the Legal Metrology Act, 2009 (1 of 2010) where, the \npackage in which the commodity is pre-packed or a label securely affixed thereto is \nrequired to bear the declarations under the provisions of the Legal Metrology Act, \n2009 (1 of 2010) and the rules made thereunder; \n \n(iii) \"tariff item\", \"sub-heading\", \"heading\" and \"Chapter\" shall mean respectively a \ntariff item, sub-heading, heading and Chapter as specified in the First Schedule to the \nCustoms Tariff Act, 1975 (51 of 1975); \n \n(b) the rules for the interpretation of the First Schedule to the Customs Tariff Act, 1975"
+        }
+      ],
+      "current_retrieval_seconds": 0.218983,
+      "current_rerank_seconds": 1.220593,
+      "current_total_seconds": 1.439576,
+      "current_evidence_coverage": 0.7391,
+      "current_retrieved": [
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 0,
+          "content": "1 \n \nDisclaimer: The GST rates in relation to certain Goods have under gone changes since the \nintroduction of GST upon the recommendation of GST Council. These changes have been given \neffect through amending notifications issued from time to time. \nOnly Notifications as published in the official Gazette of Government of India have the force of \nlaw and may be referred. \n \nThis document is only for ease of reference and relevant notification will only have \nlegal authority. \n \n1. CGST rates on goods as on 22.09.2025 [Notification No. 09/2025-Central Tax (Rate), \ndated 17th September, 2025]. \n \nSchedule I – 2.5% \n \nS. No. Chapter/Head\ning/Sub-\nheading/Tariff \nitem \nDescription of goods Rate \n(1) (2) (3)  \n1.  0101 21 00, \n0101 29 \nLive horses 2.5% \n2.  0202, 0203, \n0204, 0205, \n0206, 0207, \n0208, 0209, \n0210 \nAll goods, other than fresh or chilled, pre-packaged and \nlabelled \n2.5% \n3.  0303, 0304, \n0305, 0306, \n0307, 0308, \n0309"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 79,
+          "content": "2009 (1 of 2010) where, the package in which the commodity is pre-packed \nor a label securely affixed thereto is required to bear the declarations under \nthe provisions of the Legal Metrology Act, 2009 (1 of 2010) and the rules \nmade thereunder; \n(iii) ―tariff item‖, ―sub-heading‖ ―heading‖ and ―Chapter‖ shall mean \nrespectively a tariff item, heading, sub-heading and Chapter as specified in \nthe First Schedule to the Customs Tariff Act, 1975 (51 of 1975); \n(iv) ―Government entity‖ shall mean an authority or a board or any other body \nincluding a society, trust, corporation, which is- \n(a) set up by an Act of Parliament or State Legislature; or \n(b) established by any Government,  \nwith 90 percent or more participation by way of equity or control, to carry \nout a function entrusted by the Central Government, State government, \nUnion territory or a local authority;"
+        },
+        {
+          "source": "gst_ready_reckoner.pdf",
+          "page": 72,
+          "content": "Customs Tariff Act, 1975 (51 of 1975); \n \n(b) the rules for the interpretation of the First Schedule to the Customs Tariff Act, 1975 \n(51 of 1975) including the Section and Chapter Notes and the General Explanatory Notes \nof the First Schedule shall, so far as may be, apply to the interpretation of this notification; \n \n(c) the words and expressions used and not defined in this notification, but defined in \nthe Central Goods and Service Tax Act, 2017 (12 of 2017), the Integrated Goods and \nServices Tax Act, 2017 (13 of 2017) and the Union Territory Goods and Services Tax Act, \n2017 (14 of 2017), shall have the same meanings as assigned to them in those Acts. \n \n2.  This notification shall come into force with effect from the 22nd day of September, 2025. \n \n2. Exempted Goods as on 22.09.2025 [Notification No. 10/2025-Central Tax (Rate) dated \n17th September, 2025] \n \nSCHEDULE \n \nS \nNo. \nChapter / \nHeading / Sub-\nHeading / Tariff-\nItem \nDescription of goods Rate"
+        }
+      ]
+    }
+  ]
+}
