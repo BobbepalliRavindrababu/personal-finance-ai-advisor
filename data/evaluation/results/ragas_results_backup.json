@@ -1,0 +1,46 @@
+{
+    "evaluation_date": "2026-12-01T13:39:50.722760+00:00",
+    "dataset_size": 1,
+    "top_k": 3,
+    "averages": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9923570870333916,
+        "context_precision": 0.9999999999666667,
+        "context_recall": 1.0
+    },
+    "results": [
+        {
+            "id": "SEBI001",
+            "question": "What is the difference between savings and investments?",
+            "source": "sebi_financial_education.pdf",
+            "page": 5,
+            "ground_truth": "Savings are the surplus of income over expenditure and are generally kept available for short-term or urgent needs. Investments involve deploying savings into financial or non-financial products with the expectation of earning returns over time. Savings generally have higher liquidity and lower risk, while investment risk and liquidity depend on the asset.",
+            "reference_context": "Savings are the surplus of income over expenditure. Savings maintain liquidity for short-term or urgent requirements. Investments deploy money into products with the expectation of returns. Investment risk depends on the asset.",
+            "generated_answer": "Based on the provided text, the differences between savings and investments are as follows:\n\n*   **Meaning:** Savings is the portion of one’s income not used for expenses (the surplus of income over expenditure). Investment is the act of deploying money from savings into financial or non-financial products to make money grow.\n*   **Purpose:** Savings are made to maintain liquidity to meet short-term or urgent requirements. Investments are made to grow money by creating assets that can generate future income or increase in value.\n*   **Risk:** Savings have low or negligible risk, whereas the risk for investments depends on the specific asset chosen.\n*   **Liquidity:** Savings are highly liquid, while investments are comparatively less liquid.",
+            "retrieved_contexts": [
+                "Investment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various \nproducts in which investments may be done are financial \nproducts viz. fixed deposit in bank, buying shares in stock \nmarket, investing in Mutual funds, etc. and non-financial \nproducts viz. purchase of land, gold, silver, etc. The \ninvestments may be done for short term, medium term or long-\nterm. While investing one should always remember that return on investments may rise \nor fall over time and it is quite normal for that to happen.  \n \nDifference between Savings and Investments is mentioned in the table below: \n \n Savings in Bank \nAccounts \nInvestment in Fixed Deposits \nand other financial products \nMeaning A portion of one’s income \nwhich is not used for \nexpenses. \nPutting your money in various \ninvestment products to make \nmoney grow. \nPurpose Savings are made to maintain",
+                "Financial Education Booklet \n5 | P a g e  \n \nChapter 2 - Key Concepts in personal finance \n \nSome important concepts in personal finance which an individual should be aware of while \nmanaging their personal finances are mentioned as below: \n \nWhat are Savings? \nSavings are the surplus of income over expenditure.  \n \na. Income- Money earned from various sources like Salary, Wages, etc. \n \nb. Expenditure- Money spent on various items which include essential and non-\nessential items. \n \nPeople usually meet their short term goals with savings. Money in savings account of a \nbank earns a small amount of interest and it is easy to withdraw it whenever needed. \nPeople can save in savings bank accounts, Post Office savings accounts, etc. \n \nWhat are Investments? \nInvestment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various",
+                "Meaning A portion of one’s income \nwhich is not used for \nexpenses. \nPutting your money in various \ninvestment products to make \nmoney grow. \nPurpose Savings are made to maintain \nliquidity to meet short term or \nurgent requirements. \nInvestments are made to make the \nmoney grow by creating assets that \ncan generate income in the \nfuture/increase value of assets. \nRisk Low or negligible Depends upon the asset in which \ninvestment is done. \nLiquidity Highly liquid Comparatively less liquid"
+            ],
+            "retrieved_count": 3,
+            "metrics": {
+                "faithfulness": {
+                    "score": 1.0,
+                    "reason": null
+                },
+                "answer_relevancy": {
+                    "score": 0.9923570870333916,
+                    "reason": null
+                },
+                "context_precision": {
+                    "score": 0.9999999999666667,
+                    "reason": null
+                },
+                "context_recall": {
+                    "score": 1.0,
+                    "reason": null
+                }
+            }
+        }
+    ]
+}

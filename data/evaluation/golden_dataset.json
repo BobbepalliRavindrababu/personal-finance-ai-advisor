@@ -1,0 +1,128 @@
+
+{
+  "dataset_name": "Personal Finance AI Advisor Golden Dataset",
+  "version": "1.0",
+  "description": "Source-grounded evaluation questions based on the SEBI Financial Education Booklet and CBIC GST Ready Reckoner.",
+  "records": [
+    {
+      "id": "SEBI001",
+      "question": "What is the difference between savings and investments?",
+      "ground_truth": "Savings are the surplus of income over expenditure and are generally kept available for short-term or urgent needs. Investments involve deploying savings into financial or non-financial products with the expectation of earning returns over time. Savings generally have higher liquidity and lower risk, while investment risk and liquidity depend on the asset.",
+      "reference_context": "Savings are the surplus of income over expenditure. Savings maintain liquidity for short-term or urgent requirements. Investments deploy money into products with the expectation of returns. Investment risk depends on the asset.",
+      "source": "sebi_financial_education.pdf",
+      "page": 5
+    },
+    {
+      "id": "SEBI002",
+      "question": "Why should individuals start saving and investing early?",
+      "ground_truth": "Starting early gives investments more time to grow and helps individuals work towards long-term goals such as buying a house, financing children's education and funding retirement.",
+      "reference_context": "The booklet explains that investing money can bring individuals closer to financial goals and that starting earlier improves their ability to meet goals such as home ownership, education and retirement.",
+      "source": "sebi_financial_education.pdf",
+      "page": 6
+    },
+    {
+      "id": "SEBI003",
+      "question": "What is inflation and how does it affect purchasing power?",
+      "ground_truth": "Inflation is the rise in prices of goods and services over time. As prices increase, a unit of money buys fewer goods and services, reducing its purchasing power. Inflation can also reduce the real value of investments.",
+      "reference_context": "Inflation refers to rising prices of goods and services. The purchasing power of money decreases as the cost of goods and services increases.",
+      "source": "sebi_financial_education.pdf",
+      "page": 6
+    },
+    {
+      "id": "SEBI004",
+      "question": "What is the difference between simple interest and compound interest?",
+      "ground_truth": "Simple interest is earned only on the original principal. Compound interest is earned on the original principal as well as previously accumulated interest.",
+      "reference_context": "The booklet defines simple interest as interest earned only on principal and compounding as earning interest on principal plus previously earned interest.",
+      "source": "sebi_financial_education.pdf",
+      "page": 7
+    },
+    {
+      "id": "SEBI005",
+      "question": "What is rupee cost averaging?",
+      "ground_truth": "Rupee cost averaging means investing a fixed amount at regular intervals regardless of market fluctuations. More units are purchased when prices are low and fewer units when prices are high, averaging the purchase cost over time.",
+      "reference_context": "A fixed amount is invested at regular intervals irrespective of market fluctuations. The investor buys more units at lower prices and fewer units at higher prices.",
+      "source": "sebi_financial_education.pdf",
+      "page": 8
+    },
+    {
+      "id": "SEBI006",
+      "question": "What are the three pillars of investment?",
+      "ground_truth": "The three pillars are safety, liquidity and return. Safety concerns protection of principal and returns, liquidity concerns how easily an investment can be converted into cash at fair value, and return refers to income or capital appreciation.",
+      "reference_context": "The booklet identifies safety, liquidity and return as the three pillars of investment and explains each concept.",
+      "source": "sebi_financial_education.pdf",
+      "page": 14
+    },
+    {
+      "id": "SEBI007",
+      "question": "Why is diversification important when investing?",
+      "ground_truth": "Diversification means investing across different financial instruments or asset classes rather than putting all money into one asset class. Its goal is to find an appropriate balance between risk and return.",
+      "reference_context": "The booklet advises investors not to put all their money in one basket and describes diversification as investing in various financial instruments or asset classes to balance risk and return.",
+      "source": "sebi_financial_education.pdf",
+      "page": 14
+    },
+    {
+      "id": "SEBI008",
+      "question": "What precautions should investors take when dealing with investment advisers?",
+      "ground_truth": "Investors should deal only with SEBI-registered investment advisers, verify their registration, ask for risk profiling, pay advisory fees through banking channels and avoid assured-return promises, unregistered entities and investment decisions based only on tips or messages.",
+      "reference_context": "The booklet advises checking SEBI registration, obtaining risk profiling, paying advisory fees through banking channels and avoiding unregistered advisers and assured-return promises.",
+      "source": "sebi_financial_education.pdf",
+      "page": 58
+    },
+    {
+      "id": "SEBI009",
+      "question": "Why should financial plans be reviewed regularly?",
+      "ground_truth": "Financial goals and personal circumstances can change over time. Regularly reviewing financial plans and investments helps individuals track progress and modify their plans when circumstances change.",
+      "reference_context": "The booklet recommends regularly reviewing progress towards financial goals and investments and modifying financial plans as circumstances change.",
+      "source": "sebi_financial_education.pdf",
+      "page": 14
+    },
+    {
+      "id": "SEBI010",
+      "question": "What is net worth and how is it calculated?",
+      "ground_truth": "Net worth is the difference between the assets a person owns and the liabilities they owe. It is calculated by subtracting total liabilities from total assets.",
+      "reference_context": "The booklet defines net worth as assets owned minus liabilities owed and provides an example calculation.",
+      "source": "sebi_financial_education.pdf",
+      "page": 10
+    },
+    {
+      "id": "GST001",
+      "question": "What CGST rate does the GST Ready Reckoner list for live horses under Schedule I?",
+      "ground_truth": "The GST Ready Reckoner lists live horses under the specified tariff headings at a CGST rate of 2.5% in Schedule I.",
+      "reference_context": "Schedule I – 2.5% lists live horses under tariff items 0101 21 00 and 0101 29.",
+      "source": "gst_ready_reckoner.pdf",
+      "page": 1
+    },
+    {
+      "id": "GST002",
+      "question": "What CGST rate is listed for butter and ghee under Schedule I?",
+      "ground_truth": "The Ready Reckoner lists butter and other fats and oils derived from milk, including ghee, under heading 0405 at a CGST rate of 2.5%.",
+      "reference_context": "Schedule I lists heading 0405 for butter and other fats and oils derived from milk, including ghee, at 2.5%.",
+      "source": "gst_ready_reckoner.pdf",
+      "page": 1
+    },
+    {
+      "id": "GST003",
+      "question": "What CGST rate is listed for artificial honey under Schedule II?",
+      "ground_truth": "The Ready Reckoner lists artificial honey, whether or not mixed with natural honey, under heading 1702 at a CGST rate of 9% in Schedule II.",
+      "reference_context": "Schedule II – 9% lists artificial honey under heading 1702 at 9%.",
+      "source": "gst_ready_reckoner.pdf",
+      "page": 28
+    },
+    {
+      "id": "GST004",
+      "question": "What CGST rate is listed for vinegar under heading 2209?",
+      "ground_truth": "The Ready Reckoner lists vinegar and substitutes for vinegar obtained from acetic acid under heading 2209 at a CGST rate of 9% in Schedule II.",
+      "reference_context": "Schedule II lists heading 2209 for vinegar and substitutes for vinegar obtained from acetic acid at 9%.",
+      "source": "gst_ready_reckoner.pdf",
+      "page": 28
+    },
+    {
+      "id": "GST005",
+      "question": "Does the GST Ready Reckoner itself have legal authority, and what should users consult?",
+      "ground_truth": "The Ready Reckoner is provided for ease of reference. The document states that only notifications published in the Official Gazette of the Government of India have the force of law, and users should refer to the relevant notifications.",
+      "reference_context": "The document's disclaimer says that the Ready Reckoner is only for ease of reference and that relevant notifications published in the Official Gazette have legal authority.",
+      "source": "gst_ready_reckoner.pdf",
+      "page": 1
+    }
+  ]
+}

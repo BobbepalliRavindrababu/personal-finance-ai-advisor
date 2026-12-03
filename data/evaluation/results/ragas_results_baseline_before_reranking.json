@@ -1,0 +1,82 @@
+{
+    "evaluation_date": "2026-12-03T06:28:31.852500+00:00",
+    "dataset_size": 2,
+    "evaluated_records": 2,
+    "top_k": 5,
+    "averages": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9544547264772905,
+        "context_precision": 0.6249999999708333,
+        "context_recall": 1.0
+    },
+    "results": [
+        {
+            "id": "SEBI001",
+            "question": "What is the difference between savings and investments?",
+            "source": "sebi_financial_education.pdf",
+            "page": 5,
+            "ground_truth": "Savings are the surplus of income over expenditure and are generally kept available for short-term or urgent needs. Investments involve deploying savings into financial or non-financial products with the expectation of earning returns over time. Savings generally have higher liquidity and lower risk, while investment risk and liquidity depend on the asset.",
+            "reference_context": "Savings are the surplus of income over expenditure. Savings maintain liquidity for short-term or urgent requirements. Investments deploy money into products with the expectation of returns. Investment risk depends on the asset.",
+            "generated_answer": "Based on the provided text, the differences between savings and investments are as follows:\n\n*   **Meaning:** Savings is the portion of one’s income not used for expenses (the surplus of income over expenditure). Investment is the act of deploying money from savings into financial or non-financial products to make money grow.\n*   **Purpose:** Savings are made to maintain liquidity to meet short-term or urgent requirements. Investments are made to grow money by creating assets that can generate future income or increase in value.\n*   **Risk:** Savings have low or negligible risk, whereas the risk for investments depends on the specific asset chosen.\n*   **Liquidity:** Savings are highly liquid, while investments are comparatively less liquid.",
+            "retrieved_contexts": [
+                "Investment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various \nproducts in which investments may be done are financial \nproducts viz. fixed deposit in bank, buying shares in stock \nmarket, investing in Mutual funds, etc. and non-financial \nproducts viz. purchase of land, gold, silver, etc. The \ninvestments may be done for short term, medium term or long-\nterm. While investing one should always remember that return on investments may rise \nor fall over time and it is quite normal for that to happen.  \n \nDifference between Savings and Investments is mentioned in the table below: \n \n Savings in Bank \nAccounts \nInvestment in Fixed Deposits \nand other financial products \nMeaning A portion of one’s income \nwhich is not used for \nexpenses. \nPutting your money in various \ninvestment products to make \nmoney grow. \nPurpose Savings are made to maintain",
+                "Financial Education Booklet \n5 | P a g e  \n \nChapter 2 - Key Concepts in personal finance \n \nSome important concepts in personal finance which an individual should be aware of while \nmanaging their personal finances are mentioned as below: \n \nWhat are Savings? \nSavings are the surplus of income over expenditure.  \n \na. Income- Money earned from various sources like Salary, Wages, etc. \n \nb. Expenditure- Money spent on various items which include essential and non-\nessential items. \n \nPeople usually meet their short term goals with savings. Money in savings account of a \nbank earns a small amount of interest and it is easy to withdraw it whenever needed. \nPeople can save in savings bank accounts, Post Office savings accounts, etc. \n \nWhat are Investments? \nInvestment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various",
+                "Meaning A portion of one’s income \nwhich is not used for \nexpenses. \nPutting your money in various \ninvestment products to make \nmoney grow. \nPurpose Savings are made to maintain \nliquidity to meet short term or \nurgent requirements. \nInvestments are made to make the \nmoney grow by creating assets that \ncan generate income in the \nfuture/increase value of assets. \nRisk Low or negligible Depends upon the asset in which \ninvestment is done. \nLiquidity Highly liquid Comparatively less liquid"
+            ],
+            "retrieved_count": 3,
+            "metrics": {
+                "faithfulness": {
+                    "score": 1.0,
+                    "reason": null
+                },
+                "answer_relevancy": {
+                    "score": 0.9923570870333916,
+                    "reason": null
+                },
+                "context_precision": {
+                    "score": 0.9999999999666667,
+                    "reason": null
+                },
+                "context_recall": {
+                    "score": 1.0,
+                    "reason": null
+                }
+            }
+        },
+        {
+            "id": "SEBI002",
+            "question": "Why should individuals start saving and investing early?",
+            "source": "sebi_financial_education.pdf",
+            "page": 6,
+            "ground_truth": "Starting early gives investments more time to grow and helps individuals work towards long-term goals such as buying a house, financing children's education and funding retirement.",
+            "reference_context": "The booklet explains that investing money can bring individuals closer to financial goals and that starting earlier improves their ability to meet goals such as home ownership, education and retirement.",
+            "generated_answer": "Individuals should start saving and investing early because the earlier you start, the better you will be placed to meet your financial goals, such as owning a house, financing your child's education, and funding your retirement. Additionally, investing allows your money to grow, and any increase in the value of the investment or returns received brings you closer to achieving those goals.",
+            "retrieved_contexts": [
+                "Financial Education Booklet \n5 | P a g e  \n \nChapter 2 - Key Concepts in personal finance \n \nSome important concepts in personal finance which an individual should be aware of while \nmanaging their personal finances are mentioned as below: \n \nWhat are Savings? \nSavings are the surplus of income over expenditure.  \n \na. Income- Money earned from various sources like Salary, Wages, etc. \n \nb. Expenditure- Money spent on various items which include essential and non-\nessential items. \n \nPeople usually meet their short term goals with savings. Money in savings account of a \nbank earns a small amount of interest and it is easy to withdraw it whenever needed. \nPeople can save in savings bank accounts, Post Office savings accounts, etc. \n \nWhat are Investments? \nInvestment is the act of deployment of money out of savings \ninto financial or non-financial products with the expectation of \nearning higher returns over a period of time. The various",
+                "Financial Education Booklet \n11 | P a g e  \n \nYour net worth indicates your capacity to achieve your financial goals, such as buying a \nhome, paying for university education, future medical expenses, repayment of loan, etc. \n \nDevelop Financial Goals \nYour financial goals can range from acquiring assets, saving \nfor emergency as well as making investments for your future \nfinancial security. The financial goals of an individual can be \ncategorized as below: \na. Basic financial goals (food, clothing, shelter, etc.) \nb. Secondary or advanced financial goals (education, \nhouse, marriage, etc.) \nc. Retirement planning  \nd. Estate planning  \n \nIndividuals can use a variety of investment, risk management and tax planning strategies \nto meet their financial goals. These goals change over an individual's lifetime and \naccordingly the financial plan should be reviewed on a regular basis for any modification \nas per change in the circumstances.",
+                "Financial Education Booklet \n12 | P a g e  \n \nAchievable Your goal should be \nwithin a reasonable \nreach. \nI will save money. I will save ₹ 48,000/- \nevery year by setting \naside ₹ 4,000/- every \nmonth. \nRealistic Your goals need to \nbe based on \nresources and \ntasks that you can \nreasonably \nachieve. \nBy saving regularly, I \nwill become a \nmillionaire. \nBy saving regularly, I \nwill be debt free by \nJanuary next year. If I \ncontinue saving \nregularly after clearing \nall my debt, by next \nDecember I will be \nsaving the sufficient  \namount to fund  six \nmonths of my living \nexpenses. \nTime-bound Goals with timelines \nallow you to track \nyour progress and \nencourage you to \nkeep going until you \nreach your goal. \nI will save money for \nmy daughter's \nmarriage. \nI will save ₹ 50,000/- \nevery year for next 10 \nyears for my daughter's \nmarriage. \n \nGoal-based investing focuses on meeting goals that are personal and specific. The focus",
+                "Financial Education Booklet \n6 | P a g e  \n \nWhat is the importance of saving and investing? \nInvesting money makes it grow for you. Any increase in the value of the investment over \na period of time, or investment income/returns that you receive, gets you that much closer \nto your financial goals. One should start saving and investing early in his or her life. The \nearlier you start, the better you will be placed in meeting your goals like owning a house, \nfinancing your child's education, funding for your retirement, etc. \n \nWhat are Assets and Liabilities? \nItems that you own and have economic value are your assets and \nitems which you owe to others or have borrowed from others are \nyour liabilities. For example, if you save and then invest in a fixed \ndeposit, it is your asset. On the other hand, if you borrow funds/ \ntake a loan from a bank or any individual, it is your liability.  \n \nWhat is Debt? \nMoney borrowed to meet shortfall of money when expenses are more than the funds",
+                "Financial planning is must for every household. Financial planning goes beyond savings. \nIt is an investment with a purpose. It is a plan to save and spend future income and should \nbe carefully budgeted. \n \nThis literature provides a fair understanding of the personal finance world, explaining the \nconcept of financial planning, key concepts in financial literacy, various investment \noptions, savings and investment products, insurance and pension products, retirement \nplanning, caution against Ponzi schemes, tax saving options, investor protection \nmeasures, do’s and don’ts of investing, etc. \n \n \nThis booklet is meant for the general \ninvestors and at the end of completion \nof this module, it is expected that the \ntarget participants will get better \nunderstanding and better management \nof their personal finances to achieve \nbetter financial well-being."
+            ],
+            "retrieved_count": 5,
+            "metrics": {
+                "faithfulness": {
+                    "score": 1.0,
+                    "reason": null
+                },
+                "answer_relevancy": {
+                    "score": 0.9165523659211893,
+                    "reason": null
+                },
+                "context_precision": {
+                    "score": 0.249999999975,
+                    "reason": null
+                },
+                "context_recall": {
+                    "score": 1.0,
+                    "reason": null
+                }
+            }
+        }
+    ]
+}

@@ -13,3 +13,4 @@ gradio
 ragas
 assemblyai
 murf
+litellm
